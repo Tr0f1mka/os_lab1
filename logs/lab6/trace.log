@@ -1,0 +1,2680 @@
+1782  execve("./manager", ["./manager"], 0x7ffdb4616188 /* 29 vars */) = 0
+1782  brk(NULL)                         = 0x6000b4795000
+1782  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91cd0b000
+1782  access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+1782  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=31319, ...}) = 0
+1782  mmap(NULL, 31319, PROT_READ, MAP_PRIVATE, 3, 0) = 0x70e91cd03000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libzmq.so.5", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=667752, ...}) = 0
+1782  mmap(NULL, 665424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91cc60000
+1782  mmap(0x70e91cc79000, 430080, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19000) = 0x70e91cc79000
+1782  mmap(0x70e91cce2000, 98304, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x82000) = 0x70e91cce2000
+1782  mmap(0x70e91ccfa000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9a000) = 0x70e91ccfa000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0 \250\2\0\0\0\0\0"..., 832) = 832
+1782  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+1782  fstat(3, {st_mode=S_IFREG|0755, st_size=2190608, ...}) = 0
+1782  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+1782  mmap(NULL, 2231696, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91ca00000
+1782  mmap(0x70e91ca28000, 1671168, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x70e91ca28000
+1782  mmap(0x70e91cbc0000, 319488, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1c0000) = 0x70e91cbc0000
+1782  mmap(0x70e91cc0e000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x20e000) = 0x70e91cc0e000
+1782  mmap(0x70e91cc14000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x70e91cc14000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libbsd.so.0", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=81048, ...}) = 0
+1782  mmap(NULL, 86208, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91cc4a000
+1782  mmap(0x70e91cc4e000, 49152, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x70e91cc4e000
+1782  mmap(0x70e91cc5a000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x10000) = 0x70e91cc5a000
+1782  mmap(0x70e91cc5d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x12000) = 0x70e91cc5d000
+1782  mmap(0x70e91cc5f000, 192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x70e91cc5f000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libsodium.so.23", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=367408, ...}) = 0
+1782  mmap(NULL, 365624, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c9a6000
+1782  mmap(0x70e91c9b2000, 245760, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xc000) = 0x70e91c9b2000
+1782  mmap(0x70e91c9ee000, 65536, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x48000) = 0x70e91c9ee000
+1782  mmap(0x70e91c9fe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x58000) = 0x70e91c9fe000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libpgm-5.3.so.0", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=289760, ...}) = 0
+1782  mmap(NULL, 309248, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c95a000
+1782  mmap(0x70e91c95e000, 167936, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x70e91c95e000
+1782  mmap(0x70e91c987000, 102400, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2d000) = 0x70e91c987000
+1782  mmap(0x70e91c9a0000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x45000) = 0x70e91c9a0000
+1782  mmap(0x70e91c9a2000, 14336, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x70e91c9a2000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libnorm.so.1", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=379128, ...}) = 0
+1782  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91cc48000
+1782  mmap(NULL, 1104304, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c84c000
+1782  mmap(0x70e91c855000, 286720, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9000) = 0x70e91c855000
+1782  mmap(0x70e91c89b000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4f000) = 0x70e91c89b000
+1782  mmap(0x70e91c8a6000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x59000) = 0x70e91c8a6000
+1782  mmap(0x70e91c8aa000, 719280, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x70e91c8aa000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=355160, ...}) = 0
+1782  mmap(NULL, 357416, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c7f4000
+1782  mmap(0x70e91c800000, 249856, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xc000) = 0x70e91c800000
+1782  mmap(0x70e91c83d000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x49000) = 0x70e91c83d000
+1782  mmap(0x70e91c848000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x53000) = 0x70e91c848000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=2735712, ...}) = 0
+1782  mmap(NULL, 2749504, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c400000
+1782  mmap(0x70e91c4a3000, 1421312, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xa3000) = 0x70e91c4a3000
+1782  mmap(0x70e91c5fe000, 573440, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1fe000) = 0x70e91c5fe000
+1782  mmap(0x70e91c68a000, 73728, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28a000) = 0x70e91c68a000
+1782  mmap(0x70e91c69c000, 13376, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x70e91c69c000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=187120, ...}) = 0
+1782  mmap(NULL, 185256, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c7c6000
+1782  mmap(0x70e91c7ca000, 147456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x70e91c7ca000
+1782  mmap(0x70e91c7ee000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x70e91c7ee000
+1782  mmap(0x70e91c7f2000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2c000) = 0x70e91c7f2000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libmd.so.0", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=55608, ...}) = 0
+1782  mmap(NULL, 57448, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91cc39000
+1782  mmap(0x70e91cc3b000, 36864, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x70e91cc3b000
+1782  mmap(0x70e91cc44000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xb000) = 0x70e91cc44000
+1782  mmap(0x70e91cc46000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xc000) = 0x70e91cc46000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=1198376, ...}) = 0
+1782  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91cc37000
+1782  mmap(NULL, 1200152, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c6a0000
+1782  mmap(0x70e91c6b2000, 655360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x12000) = 0x70e91c6b2000
+1782  mmap(0x70e91c752000, 466944, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xb2000) = 0x70e91c752000
+1782  mmap(0x70e91c7c4000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x123000) = 0x70e91c7c4000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libkrb5.so.3", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=831744, ...}) = 0
+1782  mmap(NULL, 834296, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c334000
+1782  mmap(0x70e91c354000, 405504, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x20000) = 0x70e91c354000
+1782  mmap(0x70e91c3b7000, 237568, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x83000) = 0x70e91c3b7000
+1782  mmap(0x70e91c3f1000, 61440, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xbc000) = 0x70e91c3f1000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libk5crypto.so.3", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=178728, ...}) = 0
+1782  mmap(NULL, 176392, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c308000
+1782  mmap(0x70e91c30c000, 110592, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x70e91c30c000
+1782  mmap(0x70e91c327000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0x70e91c327000
+1782  mmap(0x70e91c332000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2a000) = 0x70e91c332000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libcom_err.so.2", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=18584, ...}) = 0
+1782  mmap(NULL, 20552, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91cc31000
+1782  mmap(0x70e91cc33000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x70e91cc33000
+1782  mmap(0x70e91cc34000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x70e91cc34000
+1782  mmap(0x70e91cc35000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x70e91cc35000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libkrb5support.so.0", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=52080, ...}) = 0
+1782  mmap(NULL, 50064, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91cc24000
+1782  mmap(0x70e91cc27000, 24576, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x70e91cc27000
+1782  mmap(0x70e91cc2d000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9000) = 0x70e91cc2d000
+1782  mmap(0x70e91cc2f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xb000) = 0x70e91cc2f000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libkeyutils.so.1", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=22680, ...}) = 0
+1782  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91cc22000
+1782  mmap(NULL, 24592, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c301000
+1782  mmap(0x70e91c303000, 8192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x70e91c303000
+1782  mmap(0x70e91c305000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x70e91c305000
+1782  mmap(0x70e91c306000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x70e91c306000
+1782  close(3)                          = 0
+1782  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libresolv.so.2", O_RDONLY|O_CLOEXEC) = 3
+1782  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1782  fstat(3, {st_mode=S_IFREG|0644, st_size=68104, ...}) = 0
+1782  mmap(NULL, 75912, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x70e91c2ee000
+1782  mmap(0x70e91c2f1000, 40960, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x70e91c2f1000
+1782  mmap(0x70e91c2fb000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xd000) = 0x70e91c2fb000
+1782  mmap(0x70e91c2fd000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000) = 0x70e91c2fd000
+1782  mmap(0x70e91c2ff000, 6280, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x70e91c2ff000
+1782  close(3)                          = 0
+1782  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91c2ec000
+1782  mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91c2e9000
+1782  arch_prctl(ARCH_SET_FS, 0x70e91c2e99c0) = 0
+1782  set_tid_address(0x70e91c2e9fe8)   = 1782
+1782  set_robust_list(0x70e91c2e9ca0, 24) = 0
+1782  rseq(0x70e91c2e96a0, 0x20, 0, 0x53053053) = 0
+1782  mprotect(0x70e91cc0e000, 16384, PROT_READ) = 0
+1782  mprotect(0x70e91c2fd000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91c306000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91cc2f000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91cc35000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91c332000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91c3f1000, 53248, PROT_READ) = 0
+1782  mprotect(0x70e91c7c4000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91cc46000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91c7f2000, 4096, PROT_READ) = 0
+1782  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91c2e7000
+1782  mprotect(0x70e91c68a000, 61440, PROT_READ) = 0
+1782  mprotect(0x70e91c848000, 8192, PROT_READ) = 0
+1782  mprotect(0x70e91c8a6000, 12288, PROT_READ) = 0
+1782  mprotect(0x70e91c9a0000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91c9fe000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91cc5d000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91ccfa000, 32768, PROT_READ) = 0
+1782  mprotect(0x600087558000, 4096, PROT_READ) = 0
+1782  mprotect(0x70e91cd50000, 8192, PROT_READ) = 0
+1782  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+1782  getrandom("\xa4\x8f\xf5\x1c\xf3\x85\xb8\x37", 8, GRND_NONBLOCK) = 8
+1782  munmap(0x70e91cd03000, 31319)     = 0
+1782  futex(0x70e91c69c83c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+1782  brk(NULL)                         = 0x6000b4795000
+1782  brk(0x6000b47c8000)               = 0x6000b47c8000
+1782  rt_sigaction(SIGINT, {sa_handler=0x600087555c0b, sa_mask=[INT], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x70e91ca45cb0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1782  rt_sigaction(SIGTERM, {sa_handler=0x600087555c0b, sa_mask=[TERM], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x70e91ca45cb0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+1782  rt_sigaction(SIGRT_1, {sa_handler=0x70e91caa10c0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x70e91ca45cb0}, NULL, 8) = 0
+1782  rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+1782  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x70e91bae6000
+1782  madvise(0x70e91bae6000, 4096, MADV_GUARD_INSTALL) = 0
+1782  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1782  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x70e91c2e6ce8, parent_tid=0x70e91c2e6990, exit_signal=0, stack=0x70e91bae6000, stack_size=0x7ffd00, tls=0x70e91c2e66c0} => {parent_tid=[1783]}, 88) = 1783
+1783  rseq(0x70e91c2e63a0, 0x20, 0, 0x53053053 <unfinished ...>
+1782  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1783  <... rseq resumed>)               = 0
+1782  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1783  set_robust_list(0x70e91c2e69a0, 24 <unfinished ...>
+1782  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+1783  <... set_robust_list resumed>)    = 0
+1782  <... mmap resumed>)               = 0x70e91b2e5000
+1783  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1782  madvise(0x70e91b2e5000, 4096, MADV_GUARD_INSTALL <unfinished ...>
+1783  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1782  <... madvise resumed>)            = 0
+1783  openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC <unfinished ...>
+1782  rt_sigprocmask(SIG_BLOCK, ~[] <unfinished ...>
+1783  <... openat resumed>)             = 3
+1782  <... rt_sigprocmask resumed>, [], 8) = 0
+1783  read(3 <unfinished ...>
+1782  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x70e91bae5ce8, parent_tid=0x70e91bae5990, exit_signal=0, stack=0x70e91b2e5000, stack_size=0x7ffd00, tls=0x70e91bae56c0} <unfinished ...>
+1783  <... read resumed>, "0-15\n", 1024) = 5
+1782  <... clone3 resumed> => {parent_tid=[1784]}, 88) = 1784
+1783  close(3 <unfinished ...>
+1782  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1784  rseq(0x70e91bae53a0, 0x20, 0, 0x53053053 <unfinished ...>
+1782  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1783  <... close resumed>)              = 0
+1782  fstat(1 <unfinished ...>
+1784  <... rseq resumed>)               = 0
+1782  <... fstat resumed>, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0
+1783  openat(AT_FDCWD, "/sys/devices/system/cpu/possible", O_RDONLY|O_CLOEXEC <unfinished ...>
+1782  write(1, "> ", 2 <unfinished ...>
+1784  set_robust_list(0x70e91bae59a0, 24 <unfinished ...>
+1782  <... write resumed>)              = 2
+1783  <... openat resumed>)             = 3
+1782  fstat(0 <unfinished ...>
+1784  <... set_robust_list resumed>)    = 0
+1782  <... fstat resumed>, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0
+1783  read(3 <unfinished ...>
+1782  read(0 <unfinished ...>
+1784  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1783  <... read resumed>, "0-15\n", 1024) = 5
+1784  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1783  close(3 <unfinished ...>
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... close resumed>)              = 0
+1783  getpid()                          = 1782
+1783  sched_getaffinity(1782, 128, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8
+1783  mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e913200000
+1783  munmap(0x70e913200000, 14680064)  = 0
+1783  munmap(0x70e918000000, 52428800)  = 0
+1783  mprotect(0x70e914000000, 135168, PROT_READ|PROT_WRITE) = 0
+1783  newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=526, ...}, 0) = 0
+1783  newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+1783  openat(AT_FDCWD, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 3
+1783  fstat(3, {st_mode=S_IFREG|0644, st_size=526, ...}) = 0
+1783  read(3, "# /etc/nsswitch.conf\n#\n# Example"..., 4096) = 526
+1783  read(3, "", 4096)                 = 0
+1783  fstat(3, {st_mode=S_IFREG|0644, st_size=526, ...}) = 0
+1783  close(3)                          = 0
+1783  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1783  fstat(3, {st_mode=S_IFREG|0644, st_size=31319, ...}) = 0
+1783  mmap(NULL, 31319, PROT_READ, MAP_PRIVATE, 3, 0) = 0x70e91cd03000
+1783  close(3)                          = 0
+1783  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/lib/x86_64-linux-gnu/", {st_mode=S_IFDIR|0755, st_size=36864, ...}, 0) = 0
+1783  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/", {st_mode=S_IFDIR|0755, st_size=36864, ...}, 0) = 0
+1783  openat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v3/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v2/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/lib/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/lib/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+1783  openat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v3/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v2/", 0x70e91c2e2a50, 0) = -1 ENOENT (No such file or directory)
+1783  openat(AT_FDCWD, "/usr/lib/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1783  newfstatat(AT_FDCWD, "/usr/lib/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+1783  munmap(0x70e91cd03000, 31319)     = 0
+1783  openat(AT_FDCWD, "/etc/protocols", O_RDONLY|O_CLOEXEC) = 3
+1783  fstat(3, {st_mode=S_IFREG|0644, st_size=3144, ...}) = 0
+1783  lseek(3, 0, SEEK_SET)             = 0
+1783  read(3, "# Internet (IP) protocols\n#\n# Up"..., 4096) = 3144
+1783  read(3, "", 4096)                 = 0
+1783  close(3)                          = 0
+1783  eventfd2(0, EFD_CLOEXEC)          = 3
+1783  fcntl(3, F_GETFL)                 = 0x2 (flags O_RDWR)
+1783  fcntl(3, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1783  fcntl(3, F_GETFL)                 = 0x802 (flags O_RDWR|O_NONBLOCK)
+1783  fcntl(3, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1783  getpid()                          = 1782
+1783  getpid()                          = 1782
+1783  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1783  mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_DROPPABLE|MAP_ANONYMOUS, -1, 0) = 0x70e91cd0a000
+1783  mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e91cd09000
+1783  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1783  getrandom("\x4b\xc1\xd4\x60\x9a\x2a\xf8\xba\x3b\x0c\xa0\x07\x8a\xfd\x17\x8a\x64\xab\x5d\xbf\xf6\xf6\xd5\x7b\xbc\x7a\x41\xbc\xa4\xc1\x1c\x77", 32, 0) = 32
+1783  eventfd2(0, EFD_CLOEXEC)          = 4
+1783  fcntl(4, F_GETFL)                 = 0x2 (flags O_RDWR)
+1783  fcntl(4, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1783  fcntl(4, F_GETFL)                 = 0x802 (flags O_RDWR|O_NONBLOCK)
+1783  fcntl(4, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1783  getpid()                          = 1782
+1783  epoll_create1(EPOLL_CLOEXEC)      = 5
+1783  epoll_ctl(5, EPOLL_CTL_ADD, 4, {events=0, data=0x70e914000bc0}) = 0
+1783  epoll_ctl(5, EPOLL_CTL_MOD, 4, {events=EPOLLIN, data=0x70e914000bc0}) = 0
+1783  getpid()                          = 1782
+1783  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x70e91aae4000
+1783  madvise(0x70e91aae4000, 4096, MADV_GUARD_INSTALL) = 0
+1783  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1783  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x70e91b2e4ce8, parent_tid=0x70e91b2e4990, exit_signal=0, stack=0x70e91aae4000, stack_size=0x7ffd00, tls=0x70e91b2e46c0} => {parent_tid=[1785]}, 88) = 1785
+1785  rseq(0x70e91b2e43a0, 0x20, 0, 0x53053053 <unfinished ...>
+1783  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1785  <... rseq resumed>)               = 0
+1783  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1785  set_robust_list(0x70e91b2e49a0, 24 <unfinished ...>
+1783  eventfd2(0, EFD_CLOEXEC <unfinished ...>
+1785  <... set_robust_list resumed>)    = 0
+1783  <... eventfd2 resumed>)           = 6
+1785  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1783  fcntl(6, F_GETFL <unfinished ...>
+1785  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1783  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1785  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1] <unfinished ...>
+1783  fcntl(6, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1785  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1783  <... fcntl resumed>)              = 0
+1785  sched_getparam(1785 <unfinished ...>
+1783  fcntl(6, F_GETFL <unfinished ...>
+1785  <... sched_getparam resumed>, [0]) = 0
+1783  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1785  sched_getscheduler(1785)          = 0 (SCHED_OTHER)
+1783  fcntl(6, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1785  sched_setscheduler(1785, SCHED_OTHER, [0] <unfinished ...>
+1783  <... fcntl resumed>)              = 0
+1785  <... sched_setscheduler resumed>) = 0
+1783  getpid( <unfinished ...>
+1785  prctl(PR_SET_NAME, "ZMQbg/Reaper" <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1785  <... prctl resumed>)              = 0
+1783  epoll_create1(EPOLL_CLOEXEC <unfinished ...>
+1785  epoll_wait(5 <unfinished ...>
+1783  <... epoll_create1 resumed>)      = 7
+1783  epoll_ctl(7, EPOLL_CTL_ADD, 6, {events=0, data=0x70e914005de0}) = 0
+1783  epoll_ctl(7, EPOLL_CTL_MOD, 6, {events=EPOLLIN, data=0x70e914005de0}) = 0
+1783  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x70e91a2e3000
+1783  madvise(0x70e91a2e3000, 4096, MADV_GUARD_INSTALL) = 0
+1783  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1783  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x70e91aae3ce8, parent_tid=0x70e91aae3990, exit_signal=0, stack=0x70e91a2e3000, stack_size=0x7ffd00, tls=0x70e91aae36c0} => {parent_tid=[1786]}, 88) = 1786
+1786  rseq(0x70e91aae33a0, 0x20, 0, 0x53053053 <unfinished ...>
+1783  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1786  <... rseq resumed>)               = 0
+1783  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1786  set_robust_list(0x70e91aae39a0, 24 <unfinished ...>
+1783  eventfd2(0, EFD_CLOEXEC <unfinished ...>
+1786  <... set_robust_list resumed>)    = 0
+1783  <... eventfd2 resumed>)           = 8
+1786  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1783  fcntl(8, F_GETFL <unfinished ...>
+1786  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1783  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1786  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1] <unfinished ...>
+1783  fcntl(8, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1786  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1783  <... fcntl resumed>)              = 0
+1786  sched_getparam(1786 <unfinished ...>
+1783  fcntl(8, F_GETFL <unfinished ...>
+1786  <... sched_getparam resumed>, [0]) = 0
+1783  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1786  sched_getscheduler(1786 <unfinished ...>
+1783  fcntl(8, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1786  <... sched_getscheduler resumed>) = 0 (SCHED_OTHER)
+1783  <... fcntl resumed>)              = 0
+1786  sched_setscheduler(1786, SCHED_OTHER, [0] <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... sched_setscheduler resumed>) = 0
+1783  <... getpid resumed>)             = 1782
+1786  prctl(PR_SET_NAME, "ZMQbg/IO/0" <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... prctl resumed>)              = 0
+1783  <... getpid resumed>)             = 1782
+1786  epoll_wait(7 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 9
+1783  setsockopt(9, SOL_SOCKET, SO_REUSEADDR, [1], 4) = 0
+1783  bind(9, {sa_family=AF_INET, sin_port=htons(5555), sin_addr=inet_addr("0.0.0.0")}, 16) = 0
+1783  listen(9, 100)                    = 0
+1783  getsockname(9, {sa_family=AF_INET, sin_port=htons(5555), sin_addr=inet_addr("0.0.0.0")}, [128 => 16]) = 0
+1783  getsockname(9, {sa_family=AF_INET, sin_port=htons(5555), sin_addr=inet_addr("0.0.0.0")}, [128 => 16]) = 0
+1783  getpid()                          = 1782
+1783  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914005de0}], 256, -1) = 1
+1783  <... write resumed>)              = 8
+1786  getpid( <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1783  <... getpid resumed>)             = 1782
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1783  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1783  <... write resumed>)              = 8
+1786  getpid( <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1786  read(6 <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1783  <... getpid resumed>)             = 1782
+1786  mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  <... mmap resumed>)               = 0x70e90c000000
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1786  munmap(0x70e910000000, 67108864 <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... munmap resumed>)             = 0
+1783  <... getpid resumed>)             = 1782
+1786  mprotect(0x70e90c000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+1783  read(8 <unfinished ...>
+1786  <... mprotect resumed>)           = 0
+1783  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1786  epoll_ctl(7, EPOLL_CTL_ADD, 9, {events=0, data=0x70e90c000880} <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... epoll_ctl resumed>)          = 0
+1783  <... getpid resumed>)             = 1782
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 9, {events=EPOLLIN, data=0x70e90c000880} <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  <... epoll_ctl resumed>)          = 0
+1783  <... poll resumed>)               = 0 (Timeout)
+1786  getpid( <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1786  poll([{fd=6, events=POLLIN}], 1, 0) = 0 (Timeout)
+1786  epoll_wait(7 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1782  <... read resumed>, "create 1\n", 1024) = 9
+1782  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1782  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x70e91c2e9c90) = 1787
+1787  set_robust_list(0x70e91c2e9ca0, 24 <unfinished ...>
+1782  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1787  <... set_robust_list resumed>)    = 0
+1782  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1787  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1782  write(1, "Ok: 1787\n", 9 <unfinished ...>
+1787  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1782  <... write resumed>)              = 9
+1787  execve("./worker", ["worker", "1", "6001", "1000"], 0x7fff652aadd8 /* 29 vars */ <unfinished ...>
+1782  write(1, "> ", 2)                 = 2
+1782  read(0 <unfinished ...>
+1787  <... execve resumed>)             = 0
+1787  brk(NULL)                         = 0x5d3537251000
+1787  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab62e000
+1787  access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=31319, ...}) = 0
+1787  mmap(NULL, 31319, PROT_READ, MAP_PRIVATE, 3, 0) = 0x78e9ab626000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libzmq.so.5", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=667752, ...}) = 0
+1787  mmap(NULL, 665424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab583000
+1787  mmap(0x78e9ab59c000, 430080, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19000) = 0x78e9ab59c000
+1787  mmap(0x78e9ab605000, 98304, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x82000) = 0x78e9ab605000
+1787  mmap(0x78e9ab61d000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9a000) = 0x78e9ab61d000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0 \250\2\0\0\0\0\0"..., 832) = 832
+1787  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+1787  fstat(3, {st_mode=S_IFREG|0755, st_size=2190608, ...}) = 0
+1787  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+1787  mmap(NULL, 2231696, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab200000
+1787  mmap(0x78e9ab228000, 1671168, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x78e9ab228000
+1787  mmap(0x78e9ab3c0000, 319488, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1c0000) = 0x78e9ab3c0000
+1787  mmap(0x78e9ab40e000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x20e000) = 0x78e9ab40e000
+1787  mmap(0x78e9ab414000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x78e9ab414000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libbsd.so.0", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=81048, ...}) = 0
+1787  mmap(NULL, 86208, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab56d000
+1787  mmap(0x78e9ab571000, 49152, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x78e9ab571000
+1787  mmap(0x78e9ab57d000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x10000) = 0x78e9ab57d000
+1787  mmap(0x78e9ab580000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x12000) = 0x78e9ab580000
+1787  mmap(0x78e9ab582000, 192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x78e9ab582000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libsodium.so.23", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=367408, ...}) = 0
+1787  mmap(NULL, 365624, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab513000
+1787  mmap(0x78e9ab51f000, 245760, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xc000) = 0x78e9ab51f000
+1787  mmap(0x78e9ab55b000, 65536, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x48000) = 0x78e9ab55b000
+1787  mmap(0x78e9ab56b000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x58000) = 0x78e9ab56b000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libpgm-5.3.so.0", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=289760, ...}) = 0
+1787  mmap(NULL, 309248, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab4c7000
+1787  mmap(0x78e9ab4cb000, 167936, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x78e9ab4cb000
+1787  mmap(0x78e9ab4f4000, 102400, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2d000) = 0x78e9ab4f4000
+1787  mmap(0x78e9ab50d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x45000) = 0x78e9ab50d000
+1787  mmap(0x78e9ab50f000, 14336, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x78e9ab50f000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libnorm.so.1", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=379128, ...}) = 0
+1787  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab4c5000
+1787  mmap(NULL, 1104304, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab0f2000
+1787  mmap(0x78e9ab0fb000, 286720, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9000) = 0x78e9ab0fb000
+1787  mmap(0x78e9ab141000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4f000) = 0x78e9ab141000
+1787  mmap(0x78e9ab14c000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x59000) = 0x78e9ab14c000
+1787  mmap(0x78e9ab150000, 719280, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x78e9ab150000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=355160, ...}) = 0
+1787  mmap(NULL, 357416, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab46d000
+1787  mmap(0x78e9ab479000, 249856, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xc000) = 0x78e9ab479000
+1787  mmap(0x78e9ab4b6000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x49000) = 0x78e9ab4b6000
+1787  mmap(0x78e9ab4c1000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x53000) = 0x78e9ab4c1000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=2735712, ...}) = 0
+1787  mmap(NULL, 2749504, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9aae00000
+1787  mmap(0x78e9aaea3000, 1421312, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xa3000) = 0x78e9aaea3000
+1787  mmap(0x78e9aaffe000, 573440, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1fe000) = 0x78e9aaffe000
+1787  mmap(0x78e9ab08a000, 73728, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28a000) = 0x78e9ab08a000
+1787  mmap(0x78e9ab09c000, 13376, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x78e9ab09c000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=187120, ...}) = 0
+1787  mmap(NULL, 185256, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab43f000
+1787  mmap(0x78e9ab443000, 147456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x78e9ab443000
+1787  mmap(0x78e9ab467000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x78e9ab467000
+1787  mmap(0x78e9ab46b000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2c000) = 0x78e9ab46b000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libmd.so.0", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=55608, ...}) = 0
+1787  mmap(NULL, 57448, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab430000
+1787  mmap(0x78e9ab432000, 36864, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x78e9ab432000
+1787  mmap(0x78e9ab43b000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xb000) = 0x78e9ab43b000
+1787  mmap(0x78e9ab43d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xc000) = 0x78e9ab43d000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=1198376, ...}) = 0
+1787  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab42e000
+1787  mmap(NULL, 1200152, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9aacda000
+1787  mmap(0x78e9aacec000, 655360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x12000) = 0x78e9aacec000
+1787  mmap(0x78e9aad8c000, 466944, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xb2000) = 0x78e9aad8c000
+1787  mmap(0x78e9aadfe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x123000) = 0x78e9aadfe000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libkrb5.so.3", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=831744, ...}) = 0
+1787  mmap(NULL, 834296, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9aac0e000
+1787  mmap(0x78e9aac2e000, 405504, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x20000) = 0x78e9aac2e000
+1787  mmap(0x78e9aac91000, 237568, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x83000) = 0x78e9aac91000
+1787  mmap(0x78e9aaccb000, 61440, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xbc000) = 0x78e9aaccb000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libk5crypto.so.3", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=178728, ...}) = 0
+1787  mmap(NULL, 176392, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab0c6000
+1787  mmap(0x78e9ab0ca000, 110592, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x78e9ab0ca000
+1787  mmap(0x78e9ab0e5000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0x78e9ab0e5000
+1787  mmap(0x78e9ab0f0000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2a000) = 0x78e9ab0f0000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libcom_err.so.2", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=18584, ...}) = 0
+1787  mmap(NULL, 20552, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab428000
+1787  mmap(0x78e9ab42a000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x78e9ab42a000
+1787  mmap(0x78e9ab42b000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x78e9ab42b000
+1787  mmap(0x78e9ab42c000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x78e9ab42c000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libkrb5support.so.0", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=52080, ...}) = 0
+1787  mmap(NULL, 50064, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9ab0b9000
+1787  mmap(0x78e9ab0bc000, 24576, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x78e9ab0bc000
+1787  mmap(0x78e9ab0c2000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9000) = 0x78e9ab0c2000
+1787  mmap(0x78e9ab0c4000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xb000) = 0x78e9ab0c4000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libkeyutils.so.1", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1787  fstat(3 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1787  <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=22680, ...}) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1787  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1783  getpid( <unfinished ...>
+1787  <... mmap resumed>)               = 0x78e9ab426000
+1783  <... getpid resumed>)             = 1782
+1787  mmap(NULL, 24592, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1787  <... mmap resumed>)               = 0x78e9ab0b2000
+1783  <... poll resumed>)               = 0 (Timeout)
+1787  mmap(0x78e9ab0b4000, 8192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1787  <... mmap resumed>)               = 0x78e9ab0b4000
+1783  <... poll resumed>)               = 0 (Timeout)
+1787  mmap(0x78e9ab0b6000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000 <unfinished ...>
+1783  getpid( <unfinished ...>
+1787  <... mmap resumed>)               = 0x78e9ab0b6000
+1783  <... getpid resumed>)             = 1782
+1787  mmap(0x78e9ab0b7000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1787  <... mmap resumed>)               = 0x78e9ab0b7000
+1783  <... poll resumed>)               = 0 (Timeout)
+1787  close(3 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1787  <... close resumed>)              = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libresolv.so.2", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=68104, ...}) = 0
+1787  mmap(NULL, 75912, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x78e9aabfb000
+1787  mmap(0x78e9aabfe000, 40960, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3000) = 0x78e9aabfe000
+1787  mmap(0x78e9aac08000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xd000) = 0x78e9aac08000
+1787  mmap(0x78e9aac0a000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000) = 0x78e9aac0a000
+1787  mmap(0x78e9aac0c000, 6280, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x78e9aac0c000
+1787  close(3)                          = 0
+1787  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab424000
+1787  mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab421000
+1787  arch_prctl(ARCH_SET_FS, 0x78e9ab4219c0) = 0
+1787  set_tid_address(0x78e9ab421fe8)   = 1787
+1787  set_robust_list(0x78e9ab421ca0, 24) = 0
+1787  rseq(0x78e9ab4216a0, 0x20, 0, 0x53053053) = 0
+1787  mprotect(0x78e9ab40e000, 16384, PROT_READ) = 0
+1787  mprotect(0x78e9aac0a000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab0b7000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab0c4000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab42c000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab0f0000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9aaccb000, 53248, PROT_READ) = 0
+1787  mprotect(0x78e9aadfe000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab43d000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab46b000, 4096, PROT_READ) = 0
+1787  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab0b0000
+1787  mprotect(0x78e9ab08a000, 61440, PROT_READ) = 0
+1787  mprotect(0x78e9ab4c1000, 8192, PROT_READ) = 0
+1787  mprotect(0x78e9ab14c000, 12288, PROT_READ) = 0
+1787  mprotect(0x78e9ab50d000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab56b000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab580000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab61d000, 32768, PROT_READ) = 0
+1787  mprotect(0x5d351e1dd000, 4096, PROT_READ) = 0
+1787  mprotect(0x78e9ab673000, 8192, PROT_READ) = 0
+1787  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+1787  getrandom("\x0d\x09\xef\x07\xb7\x20\x4d\x72", 8, GRND_NONBLOCK) = 8
+1787  munmap(0x78e9ab626000, 31319)     = 0
+1787  futex(0x78e9ab09c83c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+1787  brk(NULL)                         = 0x5d3537251000
+1787  brk(0x5d3537284000)               = 0x5d3537284000
+1787  openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "0-15\n", 1024)           = 5
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/sys/devices/system/cpu/possible", O_RDONLY|O_CLOEXEC) = 3
+1787  read(3, "0-15\n", 1024)           = 5
+1787  close(3)                          = 0
+1787  getpid()                          = 1787
+1787  sched_getaffinity(1787, 128, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8
+1787  newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=526, ...}, 0) = 0
+1787  newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+1787  openat(AT_FDCWD, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 3
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=526, ...}) = 0
+1787  read(3, "# /etc/nsswitch.conf\n#\n# Example"..., 4096) = 526
+1787  read(3, "", 4096)                 = 0
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=526, ...}) = 0
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=31319, ...}) = 0
+1787  mmap(NULL, 31319, PROT_READ, MAP_PRIVATE, 3, 0) = 0x78e9ab626000
+1787  close(3)                          = 0
+1787  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/lib/x86_64-linux-gnu/", {st_mode=S_IFDIR|0755, st_size=36864, ...}, 0) = 0
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v3/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/glibc-hwcaps/x86-64-v2/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/usr/lib/x86_64-linux-gnu/", {st_mode=S_IFDIR|0755, st_size=36864, ...}, 0) = 0
+1787  openat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v3/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/lib/glibc-hwcaps/x86-64-v2/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/lib/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/lib/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+1787  openat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v3/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v3/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v2/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/usr/lib/glibc-hwcaps/x86-64-v2/", 0x7ffc79eac570, 0) = -1 ENOENT (No such file or directory)
+1787  openat(AT_FDCWD, "/usr/lib/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+1787  newfstatat(AT_FDCWD, "/usr/lib/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+1787  munmap(0x78e9ab626000, 31319)     = 0
+1787  openat(AT_FDCWD, "/etc/protocols", O_RDONLY|O_CLOEXEC) = 3
+1787  fstat(3, {st_mode=S_IFREG|0644, st_size=3144, ...}) = 0
+1787  lseek(3, 0, SEEK_SET)             = 0
+1787  read(3, "# Internet (IP) protocols\n#\n# Up"..., 4096) = 3144
+1787  read(3, "", 4096)                 = 0
+1787  close(3)                          = 0
+1787  eventfd2(0, EFD_CLOEXEC)          = 3
+1787  fcntl(3, F_GETFL)                 = 0x2 (flags O_RDWR)
+1787  fcntl(3, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1787  fcntl(3, F_GETFL)                 = 0x802 (flags O_RDWR|O_NONBLOCK)
+1787  fcntl(3, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1787  getpid()                          = 1787
+1787  getpid()                          = 1787
+1787  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1787  mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_DROPPABLE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab62d000
+1787  mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x78e9ab62c000
+1787  rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+1787  getrandom("\xa1\xcd\xb6\x52\x5d\x11\x6f\x12\xcd\x75\x7f\xc4\xbe\x0c\x8e\x3a\xee\xb3\x95\x0d\x4c\xd0\x74\xbc\x40\xb4\xfe\x86\x05\x54\xb1\xad", 32, 0) = 32
+1787  eventfd2(0, EFD_CLOEXEC)          = 4
+1787  fcntl(4, F_GETFL)                 = 0x2 (flags O_RDWR)
+1787  fcntl(4, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1787  fcntl(4, F_GETFL)                 = 0x802 (flags O_RDWR|O_NONBLOCK)
+1787  fcntl(4, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1787  getpid()                          = 1787
+1787  epoll_create1(EPOLL_CLOEXEC)      = 5
+1787  epoll_ctl(5, EPOLL_CTL_ADD, 4, {events=0, data=0x5d3537263360}) = 0
+1787  epoll_ctl(5, EPOLL_CTL_MOD, 4, {events=EPOLLIN, data=0x5d3537263360}) = 0
+1787  getpid()                          = 1787
+1787  rt_sigaction(SIGRT_1, {sa_handler=0x78e9ab2a10c0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x78e9ab245cb0}, NULL, 8) = 0
+1787  rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+1787  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x78e9aa3fa000
+1787  madvise(0x78e9aa3fa000, 4096, MADV_GUARD_INSTALL) = 0
+1787  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1787  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x78e9aabface8, parent_tid=0x78e9aabfa990, exit_signal=0, stack=0x78e9aa3fa000, stack_size=0x7ffd00, tls=0x78e9aabfa6c0} => {parent_tid=[1788]}, 88) = 1788
+1788  rseq(0x78e9aabfa3a0, 0x20, 0, 0x53053053 <unfinished ...>
+1787  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1788  <... rseq resumed>)               = 0
+1787  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1788  set_robust_list(0x78e9aabfa9a0, 24 <unfinished ...>
+1787  eventfd2(0, EFD_CLOEXEC <unfinished ...>
+1788  <... set_robust_list resumed>)    = 0
+1787  <... eventfd2 resumed>)           = 6
+1788  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1787  fcntl(6, F_GETFL <unfinished ...>
+1788  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1787  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1788  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1] <unfinished ...>
+1787  fcntl(6, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1788  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1787  <... fcntl resumed>)              = 0
+1788  sched_getparam(1788 <unfinished ...>
+1787  fcntl(6, F_GETFL <unfinished ...>
+1788  <... sched_getparam resumed>, [0]) = 0
+1787  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1788  sched_getscheduler(1788 <unfinished ...>
+1787  fcntl(6, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1788  <... sched_getscheduler resumed>) = 0 (SCHED_OTHER)
+1787  <... fcntl resumed>)              = 0
+1788  sched_setscheduler(1788, SCHED_OTHER, [0] <unfinished ...>
+1787  getpid( <unfinished ...>
+1788  <... sched_setscheduler resumed>) = 0
+1787  <... getpid resumed>)             = 1787
+1788  prctl(PR_SET_NAME, "ZMQbg/Reaper" <unfinished ...>
+1787  epoll_create1(EPOLL_CLOEXEC <unfinished ...>
+1788  <... prctl resumed>)              = 0
+1787  <... epoll_create1 resumed>)      = 7
+1788  epoll_wait(5 <unfinished ...>
+1787  epoll_ctl(7, EPOLL_CTL_ADD, 6, {events=0, data=0x5d3537268580}) = 0
+1787  epoll_ctl(7, EPOLL_CTL_MOD, 6, {events=EPOLLIN, data=0x5d3537268580}) = 0
+1787  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x78e9a9bf9000
+1787  madvise(0x78e9a9bf9000, 4096, MADV_GUARD_INSTALL) = 0
+1787  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1787  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x78e9aa3f9ce8, parent_tid=0x78e9aa3f9990, exit_signal=0, stack=0x78e9a9bf9000, stack_size=0x7ffd00, tls=0x78e9aa3f96c0} <unfinished ...>
+1789  rseq(0x78e9aa3f93a0, 0x20, 0, 0x53053053 <unfinished ...>
+1787  <... clone3 resumed> => {parent_tid=[1789]}, 88) = 1789
+1789  <... rseq resumed>)               = 0
+1787  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1789  set_robust_list(0x78e9aa3f99a0, 24 <unfinished ...>
+1787  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1789  <... set_robust_list resumed>)    = 0
+1787  eventfd2(0, EFD_CLOEXEC <unfinished ...>
+1789  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1787  <... eventfd2 resumed>)           = 8
+1789  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1787  fcntl(8, F_GETFL <unfinished ...>
+1789  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1] <unfinished ...>
+1787  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1789  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1787  fcntl(8, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1789  sched_getparam(1789 <unfinished ...>
+1787  <... fcntl resumed>)              = 0
+1789  <... sched_getparam resumed>, [0]) = 0
+1787  fcntl(8, F_GETFL <unfinished ...>
+1789  sched_getscheduler(1789 <unfinished ...>
+1787  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1789  <... sched_getscheduler resumed>) = 0 (SCHED_OTHER)
+1787  fcntl(8, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1789  sched_setscheduler(1789, SCHED_OTHER, [0] <unfinished ...>
+1787  <... fcntl resumed>)              = 0
+1789  <... sched_setscheduler resumed>) = 0
+1787  getpid( <unfinished ...>
+1789  prctl(PR_SET_NAME, "ZMQbg/IO/0" <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1789  <... prctl resumed>)              = 0
+1787  getpid( <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1787  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1787  socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 9
+1787  setsockopt(9, SOL_SOCKET, SO_REUSEADDR, [1], 4) = 0
+1787  bind(9, {sa_family=AF_INET, sin_port=htons(6001), sin_addr=inet_addr("0.0.0.0")}, 16) = 0
+1787  listen(9, 100)                    = 0
+1787  getsockname(9, {sa_family=AF_INET, sin_port=htons(6001), sin_addr=inet_addr("0.0.0.0")}, [128 => 16]) = 0
+1787  getsockname(9, {sa_family=AF_INET, sin_port=htons(6001), sin_addr=inet_addr("0.0.0.0")}, [128 => 16]) = 0
+1787  getpid()                          = 1787
+1787  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1787  <... write resumed>)              = 8
+1789  getpid( <unfinished ...>
+1787  getpid( <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1787  <... getpid resumed>)             = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1787  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1787  <... write resumed>)              = 8
+1789  getpid( <unfinished ...>
+1787  eventfd2(0, EFD_CLOEXEC <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1787  <... eventfd2 resumed>)           = 10
+1789  read(6 <unfinished ...>
+1787  fcntl(10, F_GETFL <unfinished ...>
+1789  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1787  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1789  mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1787  fcntl(10, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1789  <... mmap resumed>)               = 0x78e9a1a00000
+1787  <... fcntl resumed>)              = 0
+1789  munmap(0x78e9a1a00000, 39845888 <unfinished ...>
+1787  fcntl(10, F_GETFL <unfinished ...>
+1789  <... munmap resumed>)             = 0
+1787  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1789  munmap(0x78e9a8000000, 27262976 <unfinished ...>
+1787  fcntl(10, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1789  <... munmap resumed>)             = 0
+1787  <... fcntl resumed>)              = 0
+1789  mprotect(0x78e9a4000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+1787  getpid( <unfinished ...>
+1789  <... mprotect resumed>)           = 0
+1787  <... getpid resumed>)             = 1787
+1789  epoll_ctl(7, EPOLL_CTL_ADD, 9, {events=0, data=0x78e9a4000880} <unfinished ...>
+1787  getpid( <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1787  <... getpid resumed>)             = 1787
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 9, {events=EPOLLIN, data=0x78e9a4000880} <unfinished ...>
+1787  poll([{fd=10, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1787  <... poll resumed>)               = 0 (Timeout)
+1789  getpid( <unfinished ...>
+1787  futex(0x78e9ab09c848, FUTEX_WAKE_PRIVATE, 2147483647 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1787  <... futex resumed>)              = 0
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1787  getpid( <unfinished ...>
+1789  <... poll resumed>)               = 0 (Timeout)
+1787  <... getpid resumed>)             = 1787
+1789  epoll_wait(7 <unfinished ...>
+1787  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1787  <... write resumed>)              = 8
+1789  getpid( <unfinished ...>
+1787  getpid( <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1787  <... getpid resumed>)             = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1787  write(10, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1787  <... write resumed>)              = 8
+1789  getpid( <unfinished ...>
+1787  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1787  <... mmap resumed>)               = 0x78e9a93f8000
+1789  read(6 <unfinished ...>
+1787  madvise(0x78e9a93f8000, 4096, MADV_GUARD_INSTALL <unfinished ...>
+1789  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1787  <... madvise resumed>)            = 0
+1789  newfstatat(AT_FDCWD, "/etc/resolv.conf" <unfinished ...>
+1787  rt_sigprocmask(SIG_BLOCK, ~[] <unfinished ...>
+1789  <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=209, ...}, 0) = 0
+1787  <... rt_sigprocmask resumed>, [], 8) = 0
+1789  openat(AT_FDCWD, "/etc/host.conf", O_RDONLY|O_CLOEXEC <unfinished ...>
+1787  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x78e9a9bf8ce8, parent_tid=0x78e9a9bf8990, exit_signal=0, stack=0x78e9a93f8000, stack_size=0x7ffd00, tls=0x78e9a9bf86c0} <unfinished ...>
+1789  <... openat resumed>)             = 11
+1789  fstat(11 <unfinished ...>
+1790  rseq(0x78e9a9bf83a0, 0x20, 0, 0x53053053 <unfinished ...>
+1787  <... clone3 resumed> => {parent_tid=[1790]}, 88) = 1790
+1790  <... rseq resumed>)               = 0
+1789  <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=92, ...}) = 0
+1790  set_robust_list(0x78e9a9bf89a0, 24 <unfinished ...>
+1787  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1790  <... set_robust_list resumed>)    = 0
+1789  read(11 <unfinished ...>
+1790  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1787  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1790  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1789  <... read resumed>, "# The \"order\" line is only used "..., 4096) = 92
+1790  getpid( <unfinished ...>
+1787  getpid( <unfinished ...>
+1790  <... getpid resumed>)             = 1787
+1789  read(11 <unfinished ...>
+1790  poll([{fd=10, events=POLLIN}], 1, 0 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1790  <... poll resumed>)               = 1 ([{fd=10, revents=POLLIN}])
+1789  <... read resumed>, "", 4096)     = 0
+1790  getpid( <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, -1 <unfinished ...>
+1790  <... getpid resumed>)             = 1787
+1789  close(11 <unfinished ...>
+1790  read(10 <unfinished ...>
+1787  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1790  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  <... close resumed>)              = 0
+1790  mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1787  getpid( <unfinished ...>
+1790  <... mmap resumed>)               = 0x78e99c000000
+1789  futex(0x78e9ab41a6ec, FUTEX_WAKE_PRIVATE, 2147483647 <unfinished ...>
+1790  munmap(0x78e9a0000000, 67108864 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1790  <... munmap resumed>)             = 0
+1789  <... futex resumed>)              = 0
+1790  mprotect(0x78e99c000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+1787  read(8 <unfinished ...>
+1790  <... mprotect resumed>)           = 0
+1789  openat(AT_FDCWD, "/etc/resolv.conf", O_RDONLY|O_CLOEXEC <unfinished ...>
+1790  getpid( <unfinished ...>
+1787  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1790  <... getpid resumed>)             = 1787
+1789  <... openat resumed>)             = 11
+1790  poll([{fd=10, events=POLLIN}], 1, 0 <unfinished ...>
+1787  getpid( <unfinished ...>
+1790  <... poll resumed>)               = 0 (Timeout)
+1789  fstat(11 <unfinished ...>
+1790  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1789  <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=209, ...}) = 0
+1787  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1789  read(11 <unfinished ...>
+1787  <... poll resumed>)               = 0 (Timeout)
+1789  <... read resumed>, "# This file was automatically ge"..., 4096) = 209
+1787  getpid( <unfinished ...>
+1789  read(11 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1789  <... read resumed>, "", 4096)     = 0
+1787  poll([{fd=8, events=POLLIN}], 1, -1 <unfinished ...>
+1789  fstat(11, {st_mode=S_IFREG|0644, st_size=209, ...}) = 0
+1789  close(11)                         = 0
+1789  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 11
+1789  connect(11, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+1789  close(11)                         = 0
+1789  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 11
+1789  connect(11, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+1789  close(11)                         = 0
+1789  newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=526, ...}, 0) = 0
+1789  openat(AT_FDCWD, "/etc/hosts", O_RDONLY|O_CLOEXEC) = 11
+1789  fstat(11, {st_mode=S_IFREG|0644, st_size=413, ...}) = 0
+1789  lseek(11, 0, SEEK_SET)            = 0
+1789  read(11, "# This file was automatically ge"..., 4096) = 413
+1789  read(11, "", 4096)                = 0
+1789  close(11)                         = 0
+1789  socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 11
+1789  fcntl(11, F_GETFL)                = 0x2 (flags O_RDWR)
+1789  fcntl(11, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1789  connect(11, {sa_family=AF_INET, sin_port=htons(5555), sin_addr=inet_addr("127.0.0.1")}, 16) = -1 EINPROGRESS (Operation now in progress)
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c000880}], 256, -1) = 1
+1789  epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data=0x78e9a40016c0} <unfinished ...>
+1786  accept4(9 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... accept4 resumed>, {sa_family=AF_INET, sin_port=htons(34424), sin_addr=inet_addr("127.0.0.1")}, [128 => 16], SOCK_CLOEXEC) = 10
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLOUT, data=0x78e9a40016c0} <unfinished ...>
+1786  setsockopt(10, SOL_TCP, TCP_NODELAY, [1], 4 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... setsockopt resumed>)         = 0
+1789  getpid( <unfinished ...>
+1786  getpeername(10 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... getpeername resumed>, {sa_family=AF_INET, sin_port=htons(34424), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getsockname(10 <unfinished ...>
+1789  <... poll resumed>)               = 0 (Timeout)
+1786  <... getsockname resumed>, {sa_family=AF_INET, sin_port=htons(5555), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1789  epoll_wait(7 <unfinished ...>
+1786  getpeername(10 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, -1) = 1
+1786  <... getpeername resumed>, {sa_family=AF_INET, sin_port=htons(34424), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1789  epoll_ctl(7, EPOLL_CTL_DEL, 11, 0x78e9a40016c4 <unfinished ...>
+1786  fcntl(10, F_GETFL <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1789  getsockopt(11, SOL_SOCKET, SO_ERROR <unfinished ...>
+1786  fcntl(10, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1789  <... getsockopt resumed>, [0], [4]) = 0
+1786  <... fcntl resumed>)              = 0
+1789  setsockopt(11, SOL_TCP, TCP_NODELAY, [1], 4 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... setsockopt resumed>)         = 0
+1786  <... getpid resumed>)             = 1782
+1789  getsockname(11 <unfinished ...>
+1786  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... getsockname resumed>, {sa_family=AF_INET, sin_port=htons(34424), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1786  <... write resumed>)              = 8
+1789  getpeername(11 <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... getpeername resumed>, {sa_family=AF_INET, sin_port=htons(5555), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914005de0}], 256, -1) = 1
+1789  fcntl(11, F_GETFL <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1786  <... getpid resumed>)             = 1782
+1789  fcntl(11, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... fcntl resumed>)              = 0
+1786  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1789  getpid( <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... getpid resumed>)             = 1782
+1789  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  read(6 <unfinished ...>
+1789  <... write resumed>)              = 8
+1786  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  epoll_wait(7 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_ADD, 10, {events=0, data=0x70e90c0008e0} <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1786  <... epoll_ctl resumed>)          = 0
+1789  getpid( <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data=0x70e90c0008e0} <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... epoll_ctl resumed>)          = 0
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data=0x70e90c0008e0} <unfinished ...>
+1789  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1786  <... epoll_ctl resumed>)          = 0
+1789  getpid( <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... recvfrom resumed>, 0x70e90c001348, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1789  read(6 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1786  <... getpid resumed>)             = 1782
+1789  epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data=0x78e9a40016c0} <unfinished ...>
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... poll resumed>)               = 0 (Timeout)
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e90c0008e0}], 256, 29994) = 1
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0} <unfinished ...>
+1786  sendto(10, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... sendto resumed>)             = 10
+1789  recvfrom(11 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data=0x70e90c0008e0} <unfinished ...>
+1789  <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+1786  <... epoll_ctl resumed>)          = 0
+1789  recvfrom(11 <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... recvfrom resumed>, 0x78e9a4001f12, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1789  getpid()                          = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0) = 0 (Timeout)
+1789  epoll_wait(7, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, 29994) = 1
+1789  sendto(11, "\377\0\0\0\0\0\0\0\1\177\3", 11, 0, NULL, 0) = 11
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, 29990) = 1
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177\3", 12, 0, NULL, NULL) = 11
+1789  epoll_wait(7 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data=0x70e90c0008e0}) = 0
+1786  recvfrom(10, 0x70e90c001353, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1786  epoll_wait(7, [{events=EPOLLOUT, data=0x70e90c0008e0}], 256, 29984) = 1
+1786  sendto(10, "\3\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 54, 0, NULL, 0 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x78e9a40016c0}], 256, 29991) = 1
+1786  <... sendto resumed>)             = 54
+1789  recvfrom(11 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data=0x70e90c0008e0} <unfinished ...>
+1789  <... recvfrom resumed>, "\3\1", 2, 0, NULL, NULL) = 2
+1786  <... epoll_ctl resumed>)          = 0
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0} <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1789  recvfrom(11, "NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 52, 0, NULL, NULL) = 52
+1789  recvfrom(11, 0x78e9a40048e8, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1789  epoll_wait(7, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, 29985) = 1
+1789  sendto(11, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 53, 0, NULL, 0) = 53
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, 29981) = 1
+1789  epoll_wait(7 <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, 29984) = 1
+1786  <... recvfrom resumed>, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 53, 0, NULL, NULL) = 53
+1789  sendto(11, "\4\31\5READY\vSocket-Type\0\0\0\3PUB", 27, 0, NULL, 0 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data=0x70e90c0008e0} <unfinished ...>
+1789  <... sendto resumed>)             = 27
+1783  <... poll resumed>)               = 0 (Timeout)
+1789  epoll_wait(7 <unfinished ...>
+1786  <... epoll_ctl resumed>)          = 0
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, 29981) = 1
+1783  getpid( <unfinished ...>
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1783  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1786  <... recvfrom resumed>, "\4\31\5READY\vSocket-Type\0\0\0\3PUB", 8192, 0, NULL, NULL) = 27
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1786  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e90c0008e0}], 256, 29972) = 1
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getpid( <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1786  <... getpid resumed>)             = 1782
+1783  getpid( <unfinished ...>
+1786  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1786  <... write resumed>)              = 8
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  futex(0x70e91c69c848, FUTEX_WAKE_PRIVATE, 2147483647 <unfinished ...>
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1786  <... futex resumed>)              = 0
+1783  getpid( <unfinished ...>
+1786  sendto(10, "\4\31\5READY\vSocket-Type\0\0\0\3SUB", 27, 0, NULL, 0 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x78e9a40016c0}], 256, 29979) = 1
+1786  <... sendto resumed>)             = 27
+1789  recvfrom(11 <unfinished ...>
+1783  read(8 <unfinished ...>
+1789  <... recvfrom resumed>, "\4\31\5READY\vSocket-Type\0\0\0\3SUB", 8192, 0, NULL, NULL) = 27
+1786  epoll_wait(7 <unfinished ...>
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0} <unfinished ...>
+1783  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  <... epoll_ctl resumed>)          = 0
+1786  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e90c0008e0}], 256, -1) = 1
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1783  getpid( <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data=0x70e90c0008e0} <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1786  <... epoll_ctl resumed>)          = 0
+1783  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1783  <... write resumed>)              = 8
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914005de0}], 256, -1) = 1
+1783  getpid( <unfinished ...>
+1786  getpid( <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1786  <... getpid resumed>)             = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1786  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1786  getpid()                          = 1782
+1786  read(6, "\1\0\0\0\0\0\0\0", 8)    = 8
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN|EPOLLOUT, data=0x70e90c0008e0}) = 0
+1786  sendto(10, "\4\n\tSUBSCRIBE", 12, 0, NULL, 0 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x78e9a40016c0}], 256, -1) = 1
+1786  <... sendto resumed>)             = 12
+1789  recvfrom(11 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... recvfrom resumed>, "\4\n\tSUBSCRIBE", 8192, 0, NULL, NULL) = 12
+1786  <... getpid resumed>)             = 1782
+1789  getpid( <unfinished ...>
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... poll resumed>)               = 0 (Timeout)
+1789  write(10, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... write resumed>)              = 8
+1786  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e90c0008e0}], 256, -1) = 1
+1789  epoll_wait(7 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data=0x70e90c0008e0}) = 0
+1786  epoll_wait(7 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1790  <... clock_nanosleep resumed>, NULL) = 0
+1790  getpid()                          = 1787
+1790  poll([{fd=10, events=POLLIN}], 1, 0) = 1 ([{fd=10, revents=POLLIN}])
+1790  getpid()                          = 1787
+1790  read(10, "\1\0\0\0\0\0\0\0", 8)   = 8
+1790  getpid()                          = 1787
+1790  poll([{fd=10, events=POLLIN}], 1, 0) = 0 (Timeout)
+1790  getpid()                          = 1787
+1790  write(6, "\1\0\0\0\0\0\0\0", 8)   = 8
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1790  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+1789  getpid()                          = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0) = 1 ([{fd=6, revents=POLLIN}])
+1789  getpid()                          = 1787
+1789  read(6, "\1\0\0\0\0\0\0\0", 8)    = 8
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0}) = 0
+1789  sendto(11, "\0\4HB:1", 6, 0, NULL, 0) = 6
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, -1) = 1
+1789  getpid( <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... recvfrom resumed>, "\0\4HB:1", 8192, 0, NULL, NULL) = 6
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... poll resumed>)               = 0 (Timeout)
+1786  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1786  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, -1) = 1
+1786  <... write resumed>)              = 8
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1783  getpid( <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 1 ([{fd=8, revents=POLLIN}])
+1783  getpid()                          = 1782
+1783  read(8, "\1\0\0\0\0\0\0\0", 8)    = 8
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1783  <... poll resumed>)               = 0 (Timeout)
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1790  <... clock_nanosleep resumed>, NULL) = 0
+1790  getpid()                          = 1787
+1790  poll([{fd=10, events=POLLIN}], 1, 0) = 0 (Timeout)
+1790  getpid()                          = 1787
+1790  write(6, "\1\0\0\0\0\0\0\0", 8)   = 8
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1790  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+1789  getpid()                          = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0) = 1 ([{fd=6, revents=POLLIN}])
+1789  getpid()                          = 1787
+1789  read(6, "\1\0\0\0\0\0\0\0", 8)    = 8
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0}) = 0
+1789  sendto(11, "\0\4HB:1", 6, 0, NULL, 0) = 6
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, -1) = 1
+1789  getpid( <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... recvfrom resumed>, "\0\4HB:1", 8192, 0, NULL, NULL) = 6
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... poll resumed>)               = 0 (Timeout)
+1786  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1786  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, -1) = 1
+1786  <... write resumed>)              = 8
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1783  getpid( <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 1 ([{fd=8, revents=POLLIN}])
+1783  getpid()                          = 1782
+1783  read(8, "\1\0\0\0\0\0\0\0", 8)    = 8
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1782  <... read resumed>, "exec 1\n", 1024) = 7
+1782  write(1, "text: ", 6)             = 6
+1782  read(0 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1790  <... clock_nanosleep resumed>, NULL) = 0
+1790  getpid()                          = 1787
+1790  poll([{fd=10, events=POLLIN}], 1, 0) = 0 (Timeout)
+1790  getpid()                          = 1787
+1790  write(6, "\1\0\0\0\0\0\0\0", 8)   = 8
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1790  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+1789  getpid()                          = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0) = 1 ([{fd=6, revents=POLLIN}])
+1789  getpid()                          = 1787
+1789  read(6, "\1\0\0\0\0\0\0\0", 8)    = 8
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0}) = 0
+1789  sendto(11, "\0\4HB:1", 6, 0, NULL, 0) = 6
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, -1) = 1
+1789  getpid( <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... recvfrom resumed>, "\0\4HB:1", 8192, 0, NULL, NULL) = 6
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... poll resumed>)               = 0 (Timeout)
+1786  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1786  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, -1) = 1
+1786  <... write resumed>)              = 8
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1783  getpid( <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 1 ([{fd=8, revents=POLLIN}])
+1783  getpid()                          = 1782
+1783  read(8, "\1\0\0\0\0\0\0\0", 8)    = 8
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1790  <... clock_nanosleep resumed>, NULL) = 0
+1790  getpid()                          = 1787
+1790  poll([{fd=10, events=POLLIN}], 1, 0) = 0 (Timeout)
+1790  getpid()                          = 1787
+1790  write(6, "\1\0\0\0\0\0\0\0", 8)   = 8
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1790  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+1789  getpid()                          = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0) = 1 ([{fd=6, revents=POLLIN}])
+1789  getpid()                          = 1787
+1789  read(6, "\1\0\0\0\0\0\0\0", 8)    = 8
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0}) = 0
+1789  sendto(11, "\0\4HB:1", 6, 0, NULL, 0) = 6
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, -1) = 1
+1789  getpid( <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... recvfrom resumed>, "\0\4HB:1", 8192, 0, NULL, NULL) = 6
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... poll resumed>)               = 0 (Timeout)
+1786  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1786  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, -1) = 1
+1786  <... write resumed>)              = 8
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1783  getpid( <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 1 ([{fd=8, revents=POLLIN}])
+1783  getpid()                          = 1782
+1783  read(8, "\1\0\0\0\0\0\0\0", 8)    = 8
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1782  <... read resumed>, "azaza\n", 1024) = 6
+1782  write(1, "pattern: ", 9)          = 9
+1782  read(0 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1782  <... read resumed>, "aza\n", 1024) = 4
+1782  eventfd2(0, EFD_CLOEXEC)          = 11
+1782  fcntl(11, F_GETFL)                = 0x2 (flags O_RDWR)
+1782  fcntl(11, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1782  fcntl(11, F_GETFL)                = 0x802 (flags O_RDWR|O_NONBLOCK)
+1782  fcntl(11, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1782  getpid()                          = 1782
+1782  getpid()                          = 1782
+1782  eventfd2(0, EFD_CLOEXEC)          = 12
+1782  fcntl(12, F_GETFL)                = 0x2 (flags O_RDWR)
+1782  fcntl(12, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1782  fcntl(12, F_GETFL)                = 0x802 (flags O_RDWR|O_NONBLOCK)
+1782  fcntl(12, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+1782  getpid()                          = 1782
+1782  epoll_create1(EPOLL_CLOEXEC)      = 13
+1782  epoll_ctl(13, EPOLL_CTL_ADD, 12, {events=0, data=0x6000b47ab4f0}) = 0
+1782  epoll_ctl(13, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data=0x6000b47ab4f0}) = 0
+1782  getpid()                          = 1782
+1782  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x70e919ae2000
+1782  madvise(0x70e919ae2000, 4096, MADV_GUARD_INSTALL) = 0
+1782  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1782  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x70e91a2e2ce8, parent_tid=0x70e91a2e2990, exit_signal=0, stack=0x70e919ae2000, stack_size=0x7ffd00, tls=0x70e91a2e26c0} <unfinished ...>
+1791  rseq(0x70e91a2e23a0, 0x20, 0, 0x53053053 <unfinished ...>
+1782  <... clone3 resumed> => {parent_tid=[1791]}, 88) = 1791
+1791  <... rseq resumed>)               = 0
+1782  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1791  set_robust_list(0x70e91a2e29a0, 24 <unfinished ...>
+1782  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1791  <... set_robust_list resumed>)    = 0
+1782  eventfd2(0, EFD_CLOEXEC <unfinished ...>
+1791  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1782  <... eventfd2 resumed>)           = 14
+1791  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1782  fcntl(14, F_GETFL <unfinished ...>
+1791  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1] <unfinished ...>
+1782  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1791  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1782  fcntl(14, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1791  sched_getparam(1791 <unfinished ...>
+1782  <... fcntl resumed>)              = 0
+1791  <... sched_getparam resumed>, [0]) = 0
+1782  fcntl(14, F_GETFL <unfinished ...>
+1791  sched_getscheduler(1791 <unfinished ...>
+1782  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1791  <... sched_getscheduler resumed>) = 0 (SCHED_OTHER)
+1782  fcntl(14, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1791  sched_setscheduler(1791, SCHED_OTHER, [0] <unfinished ...>
+1782  <... fcntl resumed>)              = 0
+1791  <... sched_setscheduler resumed>) = 0
+1782  getpid( <unfinished ...>
+1791  prctl(PR_SET_NAME, "ZMQbg/Reaper" <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1791  <... prctl resumed>)              = 0
+1782  epoll_create1(EPOLL_CLOEXEC <unfinished ...>
+1791  epoll_wait(13 <unfinished ...>
+1782  <... epoll_create1 resumed>)      = 15
+1782  epoll_ctl(15, EPOLL_CTL_ADD, 14, {events=0, data=0x6000b47abaf0}) = 0
+1782  epoll_ctl(15, EPOLL_CTL_MOD, 14, {events=EPOLLIN, data=0x6000b47abaf0}) = 0
+1782  mmap(NULL, 8392704, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x70e9192e1000
+1782  madvise(0x70e9192e1000, 4096, MADV_GUARD_INSTALL) = 0
+1782  rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+1782  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x70e919ae1ce8, parent_tid=0x70e919ae1990, exit_signal=0, stack=0x70e9192e1000, stack_size=0x7ffd00, tls=0x70e919ae16c0} => {parent_tid=[1792]}, 88) = 1792
+1792  rseq(0x70e919ae13a0, 0x20, 0, 0x53053053 <unfinished ...>
+1782  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1792  <... rseq resumed>)               = 0
+1782  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1792  set_robust_list(0x70e919ae19a0, 24 <unfinished ...>
+1782  eventfd2(0, EFD_CLOEXEC <unfinished ...>
+1792  <... set_robust_list resumed>)    = 0
+1782  <... eventfd2 resumed>)           = 16
+1792  rt_sigprocmask(SIG_SETMASK, [] <unfinished ...>
+1782  fcntl(16, F_GETFL <unfinished ...>
+1792  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1782  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1792  rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1] <unfinished ...>
+1782  fcntl(16, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1792  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1782  <... fcntl resumed>)              = 0
+1792  sched_getparam(1792 <unfinished ...>
+1782  fcntl(16, F_GETFL <unfinished ...>
+1792  <... sched_getparam resumed>, [0]) = 0
+1782  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1792  sched_getscheduler(1792 <unfinished ...>
+1782  fcntl(16, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1792  <... sched_getscheduler resumed>) = 0 (SCHED_OTHER)
+1782  <... fcntl resumed>)              = 0
+1792  sched_setscheduler(1792, SCHED_OTHER, [0] <unfinished ...>
+1782  getpid( <unfinished ...>
+1792  <... sched_setscheduler resumed>) = 0
+1782  <... getpid resumed>)             = 1782
+1792  prctl(PR_SET_NAME, "ZMQbg/IO/0" <unfinished ...>
+1782  getpid( <unfinished ...>
+1792  <... prctl resumed>)              = 0
+1782  <... getpid resumed>)             = 1782
+1792  epoll_wait(15 <unfinished ...>
+1782  poll([{fd=16, events=POLLIN}], 1, 0) = 0 (Timeout)
+1782  getpid()                          = 1782
+1782  write(14, "\1\0\0\0\0\0\0\0", 8)  = 8
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47abaf0}], 256, -1) = 1
+1782  getpid( <unfinished ...>
+1792  getpid( <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1792  <... getpid resumed>)             = 1782
+1782  write(16, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1782  <... write resumed>)              = 8
+1792  <... poll resumed>)               = 1 ([{fd=14, revents=POLLIN}])
+1782  getpid( <unfinished ...>
+1792  getpid( <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1792  <... getpid resumed>)             = 1782
+1782  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1792  read(14 <unfinished ...>
+1782  <... poll resumed>)               = 1 ([{fd=16, revents=POLLIN}])
+1792  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1782  getpid( <unfinished ...>
+1792  mmap(0x70e910000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1792  <... mmap resumed>)               = 0x70e910000000
+1782  read(16 <unfinished ...>
+1792  mprotect(0x70e910000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+1782  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1792  <... mprotect resumed>)           = 0
+1782  getpid( <unfinished ...>
+1792  newfstatat(AT_FDCWD, "/etc/resolv.conf" <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1792  <... newfstatat resumed>, {st_mode=S_IFREG|0644, st_size=209, ...}, 0) = 0
+1782  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1792  openat(AT_FDCWD, "/etc/host.conf", O_RDONLY|O_CLOEXEC <unfinished ...>
+1782  <... poll resumed>)               = 0 (Timeout)
+1792  <... openat resumed>)             = 17
+1782  getpid( <unfinished ...>
+1792  fstat(17 <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1792  <... fstat resumed>, {st_mode=S_IFREG|0644, st_size=92, ...}) = 0
+1782  poll([{fd=16, events=POLLIN}], 1, -1 <unfinished ...>
+1792  read(17, "# The \"order\" line is only used "..., 4096) = 92
+1792  read(17, "", 4096)                = 0
+1792  close(17)                         = 0
+1792  futex(0x70e91cc1a6ec, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+1792  openat(AT_FDCWD, "/etc/resolv.conf", O_RDONLY|O_CLOEXEC) = 17
+1792  fstat(17, {st_mode=S_IFREG|0644, st_size=209, ...}) = 0
+1792  read(17, "# This file was automatically ge"..., 4096) = 209
+1792  read(17, "", 4096)                = 0
+1792  fstat(17, {st_mode=S_IFREG|0644, st_size=209, ...}) = 0
+1792  close(17)                         = 0
+1792  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 17
+1792  connect(17, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+1792  close(17)                         = 0
+1792  socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 17
+1792  connect(17, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory)
+1792  close(17)                         = 0
+1792  newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=526, ...}, 0) = 0
+1792  openat(AT_FDCWD, "/etc/hosts", O_RDONLY|O_CLOEXEC) = 17
+1792  fstat(17, {st_mode=S_IFREG|0644, st_size=413, ...}) = 0
+1792  lseek(17, 0, SEEK_SET)            = 0
+1792  read(17, "# This file was automatically ge"..., 4096) = 413
+1792  read(17, "", 4096)                = 0
+1792  close(17)                         = 0
+1792  socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_TCP) = 17
+1792  fcntl(17, F_GETFL)                = 0x2 (flags O_RDWR)
+1792  fcntl(17, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1790  <... clock_nanosleep resumed>, NULL) = 0
+1792  <... fcntl resumed>)              = 0
+1790  getpid( <unfinished ...>
+1792  connect(17, {sa_family=AF_INET, sin_port=htons(6001), sin_addr=inet_addr("127.0.0.1")}, 16 <unfinished ...>
+1790  <... getpid resumed>)             = 1787
+1792  <... connect resumed>)            = -1 EINPROGRESS (Operation now in progress)
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x78e9a4000880}], 256, -1) = 1
+1792  epoll_ctl(15, EPOLL_CTL_ADD, 17, {events=0, data=0x70e9100016a0} <unfinished ...>
+1790  poll([{fd=10, events=POLLIN}], 1, 0 <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1789  accept4(9 <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLOUT, data=0x70e9100016a0} <unfinished ...>
+1790  <... poll resumed>)               = 0 (Timeout)
+1792  <... epoll_ctl resumed>)          = 0
+1789  <... accept4 resumed>, {sa_family=AF_INET, sin_port=htons(51304), sin_addr=inet_addr("127.0.0.1")}, [128 => 16], SOCK_CLOEXEC) = 12
+1792  getpid( <unfinished ...>
+1790  getpid( <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1789  setsockopt(12, SOL_TCP, TCP_NODELAY, [1], 4 <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1790  <... getpid resumed>)             = 1787
+1792  <... poll resumed>)               = 0 (Timeout)
+1789  <... setsockopt resumed>)         = 0
+1792  epoll_wait(15 <unfinished ...>
+1790  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e9100016a0}], 256, -1) = 1
+1789  getpeername(12 <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_DEL, 17, 0x70e9100016a4 <unfinished ...>
+1790  <... write resumed>)              = 8
+1792  <... epoll_ctl resumed>)          = 0
+1789  <... getpeername resumed>, {sa_family=AF_INET, sin_port=htons(51304), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1792  getsockopt(17, SOL_SOCKET, SO_ERROR <unfinished ...>
+1790  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+1792  <... getsockopt resumed>, [0], [4]) = 0
+1789  getsockname(12 <unfinished ...>
+1792  setsockopt(17, SOL_TCP, TCP_NODELAY, [1], 4 <unfinished ...>
+1789  <... getsockname resumed>, {sa_family=AF_INET, sin_port=htons(6001), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1792  <... setsockopt resumed>)         = 0
+1789  getpeername(12 <unfinished ...>
+1792  getsockname(17 <unfinished ...>
+1789  <... getpeername resumed>, {sa_family=AF_INET, sin_port=htons(51304), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1792  <... getsockname resumed>, {sa_family=AF_INET, sin_port=htons(51304), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1789  fcntl(12, F_GETFL <unfinished ...>
+1792  getpeername(17 <unfinished ...>
+1789  <... fcntl resumed>)              = 0x2 (flags O_RDWR)
+1792  <... getpeername resumed>, {sa_family=AF_INET, sin_port=htons(6001), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+1789  fcntl(12, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1792  fcntl(17, F_GETFL <unfinished ...>
+1789  <... fcntl resumed>)              = 0
+1792  <... fcntl resumed>)              = 0x802 (flags O_RDWR|O_NONBLOCK)
+1789  epoll_wait(7 <unfinished ...>
+1792  fcntl(17, F_SETFL, O_RDWR|O_NONBLOCK <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1792  <... fcntl resumed>)              = 0
+1789  getpid( <unfinished ...>
+1792  getpid( <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1792  <... getpid resumed>)             = 1782
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1792  write(14, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1792  <... write resumed>)              = 8
+1789  getpid( <unfinished ...>
+1792  epoll_wait(15 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47abaf0}], 256, -1) = 1
+1789  read(6 <unfinished ...>
+1792  getpid( <unfinished ...>
+1789  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1792  <... getpid resumed>)             = 1782
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0} <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1792  <... poll resumed>)               = 1 ([{fd=14, revents=POLLIN}])
+1789  sendto(11, "\0\4HB:1", 6, 0, NULL, 0 <unfinished ...>
+1792  getpid( <unfinished ...>
+1789  <... sendto resumed>)             = 6
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, -1) = 1
+1792  <... getpid resumed>)             = 1782
+1789  epoll_ctl(7, EPOLL_CTL_ADD, 12, {events=0, data=0x78e9a40017c0} <unfinished ...>
+1792  read(14 <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1792  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  <... epoll_ctl resumed>)          = 0
+1792  epoll_ctl(15, EPOLL_CTL_ADD, 17, {events=0, data=0x70e9100016a0} <unfinished ...>
+1786  <... recvfrom resumed>, "\0\4HB:1", 8192, 0, NULL, NULL) = 6
+1792  <... epoll_ctl resumed>)          = 0
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data=0x78e9a40017c0} <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN, data=0x70e9100016a0} <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1786  getpid( <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40017c0} <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN|EPOLLOUT, data=0x70e9100016a0} <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1792  <... epoll_ctl resumed>)          = 0
+1789  <... epoll_ctl resumed>)          = 0
+1792  recvfrom(17 <unfinished ...>
+1786  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  <... recvfrom resumed>, 0x70e910001ee8, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1789  recvfrom(12 <unfinished ...>
+1792  getpid( <unfinished ...>
+1786  <... write resumed>)              = 8
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1792  <... getpid resumed>)             = 1782
+1789  <... recvfrom resumed>, 0x78e9a4009708, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1786  epoll_wait(7 <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1789  getpid( <unfinished ...>
+1783  getpid( <unfinished ...>
+1792  <... poll resumed>)               = 0 (Timeout)
+1789  <... getpid resumed>)             = 1787
+1792  epoll_wait(15 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1792  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e9100016a0}], 256, 29992) = 1
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1792  sendto(17, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1792  <... sendto resumed>)             = 10
+1789  <... poll resumed>)               = 0 (Timeout)
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN, data=0x70e9100016a0} <unfinished ...>
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1792  <... epoll_ctl resumed>)          = 0
+1789  epoll_wait(7 <unfinished ...>
+1792  epoll_wait(15 <unfinished ...>
+1783  getpid( <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40017c0}], 256, 29987) = 2
+1783  <... getpid resumed>)             = 1782
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1783  read(8 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1783  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  sendto(12, "\377\0\0\0\0\0\0\0\1\177", 10, 0, NULL, 0 <unfinished ...>
+1783  getpid( <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e9100016a0}], 256, 29988) = 1
+1789  <... sendto resumed>)             = 10
+1792  recvfrom(17 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1792  <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data=0x78e9a40017c0} <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN|EPOLLOUT, data=0x70e9100016a0} <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1792  <... epoll_ctl resumed>)          = 0
+1783  <... poll resumed>)               = 0 (Timeout)
+1792  recvfrom(17 <unfinished ...>
+1789  recvfrom(12 <unfinished ...>
+1792  <... recvfrom resumed>, 0x70e910001ef2, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1792  epoll_wait(15 <unfinished ...>
+1789  <... recvfrom resumed>, "\377\0\0\0\0\0\0\0\1\177", 12, 0, NULL, NULL) = 10
+1792  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e9100016a0}], 256, 29979) = 1
+1783  <... poll resumed>)               = 0 (Timeout)
+1792  sendto(17, "\3", 1, 0, NULL, 0 <unfinished ...>
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40017c0} <unfinished ...>
+1792  <... sendto resumed>)             = 1
+1783  getpid( <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN, data=0x70e9100016a0} <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1792  <... epoll_ctl resumed>)          = 0
+1783  <... getpid resumed>)             = 1782
+1792  epoll_wait(15 <unfinished ...>
+1789  recvfrom(12 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... recvfrom resumed>, "\3", 2, 0, NULL, NULL) = 1
+1783  <... poll resumed>)               = 0 (Timeout)
+1789  recvfrom(12 <unfinished ...>
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1789  <... recvfrom resumed>, 0x78e9a4009713, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1789  epoll_wait(7, [{events=EPOLLOUT, data=0x78e9a40017c0}], 256, 29971) = 1
+1789  sendto(12, "\3\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 54, 0, NULL, 0 <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e9100016a0}], 256, 29975) = 1
+1789  <... sendto resumed>)             = 54
+1792  recvfrom(17 <unfinished ...>
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data=0x78e9a40017c0} <unfinished ...>
+1792  <... recvfrom resumed>, "\3\1", 2, 0, NULL, NULL) = 2
+1789  <... epoll_ctl resumed>)          = 0
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN|EPOLLOUT, data=0x70e9100016a0} <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1792  recvfrom(17, "NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 52, 0, NULL, NULL) = 52
+1792  recvfrom(17, 0x70e9100048c8, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+1792  epoll_wait(15, [{events=EPOLLOUT, data=0x70e9100016a0}], 256, 29966) = 1
+1792  sendto(17, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 53, 0, NULL, 0) = 53
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x78e9a40017c0}], 256, 29967) = 1
+1792  epoll_wait(15 <unfinished ...>
+1789  recvfrom(12 <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e9100016a0}], 256, 29965) = 1
+1789  <... recvfrom resumed>, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 53, 0, NULL, NULL) = 53
+1792  sendto(17, "\4&\5READY\vSocket-Type\0\0\0\3REQ\10Iden"..., 40, 0, NULL, 0 <unfinished ...>
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40017c0} <unfinished ...>
+1792  <... sendto resumed>)             = 40
+1789  <... epoll_ctl resumed>)          = 0
+1792  epoll_wait(15 <unfinished ...>
+1789  recvfrom(12 <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e9100016a0}], 256, 29962) = 1
+1789  <... recvfrom resumed>, "\4&\5READY\vSocket-Type\0\0\0\3REQ\10Iden"..., 8192, 0, NULL, NULL) = 40
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN, data=0x70e9100016a0} <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40017c0}], 256, 29959) = 1
+1792  epoll_wait(15 <unfinished ...>
+1789  getpid()                          = 1787
+1789  write(8, "\1\0\0\0\0\0\0\0", 8)   = 8
+1787  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1789  sendto(12, "\4\31\5READY\vSocket-Type\0\0\0\3REP", 27, 0, NULL, 0 <unfinished ...>
+1787  getpid( <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e9100016a0}], 256, 29960) = 1
+1789  <... sendto resumed>)             = 27
+1792  recvfrom(17 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1792  <... recvfrom resumed>, "\4\31\5READY\vSocket-Type\0\0\0\3REP", 8192, 0, NULL, NULL) = 27
+1789  epoll_wait(7 <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN|EPOLLOUT, data=0x70e9100016a0} <unfinished ...>
+1787  read(8 <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40017c0}], 256, -1) = 1
+1792  getpid( <unfinished ...>
+1787  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1792  <... getpid resumed>)             = 1782
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data=0x78e9a40017c0} <unfinished ...>
+1792  write(16, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... poll resumed>)               = 1 ([{fd=16, revents=POLLIN}])
+1792  <... write resumed>)              = 8
+1789  <... epoll_ctl resumed>)          = 0
+1782  getpid( <unfinished ...>
+1792  sendto(17, "\1\0\0\16exec azaza aza", 18, 0, NULL, 0 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1782  <... getpid resumed>)             = 1782
+1792  <... sendto resumed>)             = 18
+1789  epoll_wait(7 <unfinished ...>
+1782  read(16 <unfinished ...>
+1792  epoll_wait(15 <unfinished ...>
+1787  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1782  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1792  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x70e9100016a0}], 256, -1) = 1
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x78e9a40017c0}], 256, -1) = 1
+1782  getpid( <unfinished ...>
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN, data=0x70e9100016a0} <unfinished ...>
+1787  <... write resumed>)              = 8
+1782  <... getpid resumed>)             = 1782
+1792  <... epoll_ctl resumed>)          = 0
+1789  recvfrom(12 <unfinished ...>
+1782  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1792  epoll_wait(15 <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... poll resumed>)               = 0 (Timeout)
+1789  <... recvfrom resumed>, "\1\0\0\16exec azaza aza", 8192, 0, NULL, NULL) = 18
+1782  getpid( <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1782  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1782  poll([{fd=16, events=POLLIN}], 1, -1 <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1787  <... poll resumed>)               = 0 (Timeout)
+1789  getpid( <unfinished ...>
+1787  getpid( <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1787  <... getpid resumed>)             = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1787  <... poll resumed>)               = 0 (Timeout)
+1789  getpid( <unfinished ...>
+1787  getpid( <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1787  <... getpid resumed>)             = 1787
+1789  read(6 <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, -1 <unfinished ...>
+1789  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40017c0}) = 0
+1789  getpid()                          = 1787
+1789  write(8, "\1\0\0\0\0\0\0\0", 8)   = 8
+1787  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1789  sendto(12, "\1\0\0\tOk:1: 0;2", 13, 0, NULL, 0 <unfinished ...>
+1787  getpid( <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e9100016a0}], 256, -1) = 1
+1789  <... sendto resumed>)             = 13
+1792  recvfrom(17 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1792  <... recvfrom resumed>, "\1\0\0\tOk:1: 0;2", 8192, 0, NULL, NULL) = 13
+1789  getpid( <unfinished ...>
+1792  getpid( <unfinished ...>
+1787  read(8 <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1789  <... getpid resumed>)             = 1787
+1792  write(16, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1787  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1782  <... poll resumed>)               = 1 ([{fd=16, revents=POLLIN}])
+1792  <... write resumed>)              = 8
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1782  getpid( <unfinished ...>
+1792  epoll_wait(15 <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1789  <... poll resumed>)               = 0 (Timeout)
+1782  read(16 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1782  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  epoll_wait(7 <unfinished ...>
+1782  getpid( <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40017c0}], 256, -1) = 1
+1782  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1787  <... poll resumed>)               = 0 (Timeout)
+1782  <... poll resumed>)               = 0 (Timeout)
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data=0x78e9a40017c0} <unfinished ...>
+1782  getpid( <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1789  <... epoll_ctl resumed>)          = 0
+1782  write(14, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1782  <... write resumed>)              = 8
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47abaf0}], 256, -1) = 1
+1789  epoll_wait(7 <unfinished ...>
+1782  getpid( <unfinished ...>
+1792  getpid( <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, -1 <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1792  <... getpid resumed>)             = 1782
+1782  write(12, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1782  <... write resumed>)              = 8
+1791  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47ab4f0}], 256, -1) = 1
+1782  getpid( <unfinished ...>
+1792  <... poll resumed>)               = 1 ([{fd=14, revents=POLLIN}])
+1782  <... getpid resumed>)             = 1782
+1791  getpid( <unfinished ...>
+1782  getpid( <unfinished ...>
+1792  getpid( <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1791  <... getpid resumed>)             = 1782
+1782  write(16, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1782  <... write resumed>)              = 8
+1791  getpid( <unfinished ...>
+1782  getpid( <unfinished ...>
+1792  read(14 <unfinished ...>
+1782  <... getpid resumed>)             = 1782
+1791  <... getpid resumed>)             = 1782
+1782  poll([{fd=11, events=POLLIN}], 1, -1 <unfinished ...>
+1792  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1791  poll([{fd=12, events=POLLIN}], 1, 0 <unfinished ...>
+1792  getpid( <unfinished ...>
+1791  <... poll resumed>)               = 1 ([{fd=12, revents=POLLIN}])
+1792  <... getpid resumed>)             = 1782
+1791  getpid( <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1791  <... getpid resumed>)             = 1782
+1792  <... poll resumed>)               = 0 (Timeout)
+1791  read(12 <unfinished ...>
+1792  epoll_wait(15 <unfinished ...>
+1791  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1791  mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x70e904000000
+1791  munmap(0x70e908000000, 67108864)  = 0
+1791  mprotect(0x70e904000000, 135168, PROT_READ|PROT_WRITE) = 0
+1791  epoll_ctl(13, EPOLL_CTL_ADD, 16, {events=0, data=0x70e904000880}) = 0
+1791  epoll_ctl(13, EPOLL_CTL_MOD, 16, {events=EPOLLIN, data=0x70e904000880}) = 0
+1791  getpid()                          = 1782
+1791  write(14, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47abaf0}], 256, -1) = 1
+1791  <... write resumed>)              = 8
+1792  getpid( <unfinished ...>
+1791  getpid( <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1791  <... getpid resumed>)             = 1782
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1791  getpid( <unfinished ...>
+1792  <... poll resumed>)               = 1 ([{fd=14, revents=POLLIN}])
+1791  <... getpid resumed>)             = 1782
+1792  getpid( <unfinished ...>
+1791  poll([{fd=12, events=POLLIN}], 1, 0 <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1791  <... poll resumed>)               = 0 (Timeout)
+1792  read(14 <unfinished ...>
+1791  epoll_wait(13 <unfinished ...>
+1792  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1791  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e904000880}], 256, -1) = 1
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN|EPOLLOUT, data=0x70e9100016a0} <unfinished ...>
+1791  getpid( <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1791  <... getpid resumed>)             = 1782
+1792  epoll_ctl(15, EPOLL_CTL_MOD, 17, {events=EPOLLIN, data=0x70e9100016a0} <unfinished ...>
+1791  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1791  <... poll resumed>)               = 1 ([{fd=16, revents=POLLIN}])
+1792  getpid( <unfinished ...>
+1791  getpid( <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1791  <... getpid resumed>)             = 1782
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1791  read(16 <unfinished ...>
+1792  <... poll resumed>)               = 0 (Timeout)
+1791  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1792  epoll_wait(15 <unfinished ...>
+1791  getpid()                          = 1782
+1791  write(14, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47abaf0}], 256, -1) = 1
+1791  <... write resumed>)              = 8
+1792  getpid( <unfinished ...>
+1791  getpid( <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1791  <... getpid resumed>)             = 1782
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1791  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1792  <... poll resumed>)               = 1 ([{fd=14, revents=POLLIN}])
+1791  <... poll resumed>)               = 0 (Timeout)
+1792  getpid( <unfinished ...>
+1791  epoll_wait(13 <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1792  read(14, "\1\0\0\0\0\0\0\0", 8)   = 8
+1792  getpid()                          = 1782
+1792  write(16, "\1\0\0\0\0\0\0\0", 8)  = 8
+1791  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e904000880}], 256, -1) = 1
+1792  epoll_ctl(15, EPOLL_CTL_DEL, 17, 0x70e9100016a4 <unfinished ...>
+1791  getpid( <unfinished ...>
+1792  <... epoll_ctl resumed>)          = 0
+1791  <... getpid resumed>)             = 1782
+1792  close(17 <unfinished ...>
+1791  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1792  <... close resumed>)              = 0
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x78e9a40017c0}], 256, -1) = 1
+1792  getpid( <unfinished ...>
+1791  <... poll resumed>)               = 1 ([{fd=16, revents=POLLIN}])
+1792  <... getpid resumed>)             = 1782
+1789  recvfrom(12 <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1791  getpid( <unfinished ...>
+1792  <... poll resumed>)               = 0 (Timeout)
+1789  <... recvfrom resumed>, "", 8192, 0, NULL, NULL) = 0
+1792  epoll_wait(15 <unfinished ...>
+1791  <... getpid resumed>)             = 1782
+1789  getpid( <unfinished ...>
+1791  read(16 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1791  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1791  getpid( <unfinished ...>
+1789  <... write resumed>)              = 8
+1791  <... getpid resumed>)             = 1782
+1789  epoll_ctl(7, EPOLL_CTL_DEL, 12, 0x78e9a40017c4 <unfinished ...>
+1791  poll([{fd=16, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1791  <... poll resumed>)               = 0 (Timeout)
+1789  close(12 <unfinished ...>
+1791  epoll_ctl(13, EPOLL_CTL_DEL, 16, 0x70e904000884 <unfinished ...>
+1789  <... close resumed>)              = 0
+1791  <... epoll_ctl resumed>)          = 0
+1789  epoll_wait(7 <unfinished ...>
+1791  getpid( <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1791  <... getpid resumed>)             = 1782
+1789  getpid( <unfinished ...>
+1791  write(12, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1791  <... write resumed>)              = 8
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1791  close(16 <unfinished ...>
+1789  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1791  <... close resumed>)              = 0
+1789  getpid( <unfinished ...>
+1791  epoll_wait(13 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1791  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47ab4f0}], 256, -1) = 1
+1789  read(6 <unfinished ...>
+1791  getpid( <unfinished ...>
+1789  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1791  <... getpid resumed>)             = 1782
+1789  getpid( <unfinished ...>
+1791  getpid( <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1791  <... getpid resumed>)             = 1782
+1789  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1791  poll([{fd=12, events=POLLIN}], 1, 0 <unfinished ...>
+1789  <... write resumed>)              = 8
+1787  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1791  <... poll resumed>)               = 1 ([{fd=12, revents=POLLIN}])
+1789  getpid( <unfinished ...>
+1791  getpid( <unfinished ...>
+1787  getpid( <unfinished ...>
+1791  <... getpid resumed>)             = 1782
+1789  <... getpid resumed>)             = 1787
+1791  read(12 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1791  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1791  getpid( <unfinished ...>
+1787  read(8 <unfinished ...>
+1791  <... getpid resumed>)             = 1782
+1789  <... poll resumed>)               = 0 (Timeout)
+1791  getpid( <unfinished ...>
+1787  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1791  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1791  write(11, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... poll resumed>)               = 1 ([{fd=11, revents=POLLIN}])
+1791  <... write resumed>)              = 8
+1782  getpid( <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1782  <... getpid resumed>)             = 1782
+1791  epoll_ctl(13, EPOLL_CTL_DEL, 12, 0x6000b47ab4f4 <unfinished ...>
+1782  read(11 <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1782  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1791  <... epoll_ctl resumed>)          = 0
+1782  getpid( <unfinished ...>
+1787  <... poll resumed>)               = 0 (Timeout)
+1782  <... getpid resumed>)             = 1782
+1791  getpid( <unfinished ...>
+1782  write(14, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... write resumed>)              = 8
+1792  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x6000b47abaf0}], 256, -1) = 1
+1791  <... getpid resumed>)             = 1782
+1782  futex(0x70e919ae1ce8, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 2, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1792  getpid( <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1792  <... getpid resumed>)             = 1782
+1791  getpid( <unfinished ...>
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1787  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1792  <... poll resumed>)               = 1 ([{fd=14, revents=POLLIN}])
+1791  <... getpid resumed>)             = 1782
+1792  getpid( <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1787  <... write resumed>)              = 8
+1792  <... getpid resumed>)             = 1782
+1791  poll([{fd=12, events=POLLIN}], 1, 0 <unfinished ...>
+1789  getpid( <unfinished ...>
+1792  read(14 <unfinished ...>
+1791  <... poll resumed>)               = 0 (Timeout)
+1787  getpid( <unfinished ...>
+1792  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1791  rt_sigprocmask(SIG_BLOCK, ~[RT_1] <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1792  epoll_ctl(15, EPOLL_CTL_DEL, 14, 0x6000b47abaf4 <unfinished ...>
+1791  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1787  <... getpid resumed>)             = 1787
+1792  <... epoll_ctl resumed>)          = 0
+1791  madvise(0x70e919ae2000, 8368128, MADV_DONTNEED <unfinished ...>
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1792  getpid( <unfinished ...>
+1791  <... madvise resumed>)            = 0
+1787  poll([{fd=8, events=POLLIN}], 1, -1 <unfinished ...>
+1792  <... getpid resumed>)             = 1782
+1791  exit(0 <unfinished ...>
+1789  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1792  poll([{fd=14, events=POLLIN}], 1, 0 <unfinished ...>
+1791  <... exit resumed>)               = ?
+1792  <... poll resumed>)               = 0 (Timeout)
+1789  getpid( <unfinished ...>
+1792  rt_sigprocmask(SIG_BLOCK, ~[RT_1] <unfinished ...>
+1791  +++ exited with 0 +++
+1789  <... getpid resumed>)             = 1787
+1792  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1789  read(6 <unfinished ...>
+1792  madvise(0x70e9192e1000, 8368128, MADV_DONTNEED <unfinished ...>
+1789  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1792  <... madvise resumed>)            = 0
+1789  getpid( <unfinished ...>
+1792  exit(0 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1792  <... exit resumed>)               = ?
+1789  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1782  <... futex resumed>)              = 0
+1792  +++ exited with 0 +++
+1782  close(15 <unfinished ...>
+1789  <... write resumed>)              = 8
+1787  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1782  <... close resumed>)              = 0
+1789  getpid( <unfinished ...>
+1782  close(14 <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... close resumed>)              = 0
+1789  <... getpid resumed>)             = 1787
+1782  close(13 <unfinished ...>
+1787  <... getpid resumed>)             = 1787
+1782  <... close resumed>)              = 0
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1782  close(12 <unfinished ...>
+1787  read(8 <unfinished ...>
+1782  <... close resumed>)              = 0
+1789  <... poll resumed>)               = 0 (Timeout)
+1782  close(11 <unfinished ...>
+1787  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1782  <... close resumed>)              = 0
+1789  epoll_wait(7 <unfinished ...>
+1782  write(1, "Ok:1: 0;2\n", 10 <unfinished ...>
+1787  getpid( <unfinished ...>
+1782  <... write resumed>)              = 10
+1787  <... getpid resumed>)             = 1787
+1782  write(1, "> ", 2 <unfinished ...>
+1787  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1782  <... write resumed>)              = 2
+1787  <... poll resumed>)               = 0 (Timeout)
+1782  read(0 <unfinished ...>
+1787  getpid()                          = 1787
+1787  poll([{fd=8, events=POLLIN}], 1, -1 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1790  <... clock_nanosleep resumed>, NULL) = 0
+1790  getpid()                          = 1787
+1790  poll([{fd=10, events=POLLIN}], 1, 0) = 0 (Timeout)
+1790  getpid()                          = 1787
+1790  write(6, "\1\0\0\0\0\0\0\0", 8)   = 8
+1789  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x5d3537268580}], 256, -1) = 1
+1790  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=1, tv_nsec=0} <unfinished ...>
+1789  getpid()                          = 1787
+1789  poll([{fd=6, events=POLLIN}], 1, 0) = 1 ([{fd=6, revents=POLLIN}])
+1789  getpid()                          = 1787
+1789  read(6, "\1\0\0\0\0\0\0\0", 8)    = 8
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data=0x78e9a40016c0}) = 0
+1789  sendto(11, "\0\4HB:1", 6, 0, NULL, 0) = 6
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, -1) = 1
+1789  getpid( <unfinished ...>
+1786  recvfrom(10 <unfinished ...>
+1789  <... getpid resumed>)             = 1787
+1786  <... recvfrom resumed>, "\0\4HB:1", 8192, 0, NULL, NULL) = 6
+1789  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getpid( <unfinished ...>
+1789  <... poll resumed>)               = 0 (Timeout)
+1786  <... getpid resumed>)             = 1782
+1789  epoll_wait(7 <unfinished ...>
+1786  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1789  <... epoll_wait resumed>, [{events=EPOLLOUT, data=0x78e9a40016c0}], 256, -1) = 1
+1786  <... write resumed>)              = 8
+1783  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1789  epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data=0x78e9a40016c0} <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1789  <... epoll_ctl resumed>)          = 0
+1783  getpid( <unfinished ...>
+1789  epoll_wait(7 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 1 ([{fd=8, revents=POLLIN}])
+1783  getpid()                          = 1782
+1783  read(8, "\1\0\0\0\0\0\0\0", 8)    = 8
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  clock_nanosleep(CLOCK_REALTIME, 0, {tv_sec=0, tv_nsec=500000000} <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  getpid()                          = 1782
+1783  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1783  poll([{fd=8, events=POLLIN}], 1, 200 <unfinished ...>
+1782  <... read resumed>, "", 1024)     = 0
+1782  kill(1787, SIGKILL)               = 0
+1790  <... clock_nanosleep resumed> <unfinished ...>) = ?
+1789  <... epoll_wait resumed> <unfinished ...>) = ?
+1788  <... epoll_wait resumed> <unfinished ...>) = ?
+1782  wait4(1787 <unfinished ...>
+1790  +++ killed by SIGKILL +++
+1789  +++ killed by SIGKILL +++
+1787  <... poll resumed> <unfinished ...>) = ?
+1788  +++ killed by SIGKILL +++
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e90c0008e0}], 256, -1) = 1
+1787  +++ killed by SIGKILL +++
+1782  <... wait4 resumed>, NULL, 0, NULL) = 1787
+1786  recvfrom(10 <unfinished ...>
+1782  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=1787, si_uid=1000, si_status=SIGKILL, si_utime=0, si_stime=1 /* 0.01 s */} ---
+1786  <... recvfrom resumed>, "", 8192, 0, NULL, NULL) = 0
+1782  futex(0x70e91c2e6ce8, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 2, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1786  getpid( <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1786  <... getpid resumed>)             = 1782
+1783  getpid( <unfinished ...>
+1786  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1786  <... write resumed>)              = 8
+1783  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  epoll_ctl(7, EPOLL_CTL_DEL, 10, 0x70e90c0008e4 <unfinished ...>
+1783  <... poll resumed>)               = 0 (Timeout)
+1786  <... epoll_ctl resumed>)          = 0
+1783  getpid( <unfinished ...>
+1786  close(10 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1786  <... close resumed>)              = 0
+1783  write(4, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1785  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914000bc0}], 256, -1) = 1
+1783  <... write resumed>)              = 8
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914005de0}], 256, -1) = 1
+1785  getpid( <unfinished ...>
+1786  getpid( <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1785  <... getpid resumed>)             = 1782
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1786  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1785  getpid( <unfinished ...>
+1786  getpid( <unfinished ...>
+1783  getpid( <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1785  <... getpid resumed>)             = 1782
+1786  read(6 <unfinished ...>
+1783  <... getpid resumed>)             = 1782
+1786  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1785  poll([{fd=4, events=POLLIN}], 1, 0 <unfinished ...>
+1786  getpid( <unfinished ...>
+1783  write(8, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1785  <... poll resumed>)               = 1 ([{fd=4, revents=POLLIN}])
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1783  <... write resumed>)              = 8
+1786  <... poll resumed>)               = 0 (Timeout)
+1785  getpid( <unfinished ...>
+1786  epoll_wait(7 <unfinished ...>
+1783  getpid( <unfinished ...>
+1785  <... getpid resumed>)             = 1782
+1783  <... getpid resumed>)             = 1782
+1785  read(4 <unfinished ...>
+1783  poll([{fd=3, events=POLLIN}], 1, -1 <unfinished ...>
+1785  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1785  epoll_ctl(5, EPOLL_CTL_ADD, 8, {events=0, data=0x70e9100014c0}) = 0
+1785  epoll_ctl(5, EPOLL_CTL_MOD, 8, {events=EPOLLIN, data=0x70e9100014c0}) = 0
+1785  getpid()                          = 1782
+1785  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914005de0}], 256, -1) = 1
+1785  <... write resumed>)              = 8
+1786  getpid( <unfinished ...>
+1785  getpid( <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1785  <... getpid resumed>)             = 1782
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1785  getpid( <unfinished ...>
+1786  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1785  <... getpid resumed>)             = 1782
+1786  getpid( <unfinished ...>
+1785  poll([{fd=4, events=POLLIN}], 1, 0 <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1785  <... poll resumed>)               = 0 (Timeout)
+1786  read(6 <unfinished ...>
+1785  epoll_wait(5 <unfinished ...>
+1786  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1785  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e9100014c0}], 256, -1) = 1
+1786  epoll_ctl(7, EPOLL_CTL_DEL, 9, 0x70e90c000884 <unfinished ...>
+1785  getpid( <unfinished ...>
+1786  <... epoll_ctl resumed>)          = 0
+1785  <... getpid resumed>)             = 1782
+1786  close(9 <unfinished ...>
+1785  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  <... close resumed>)              = 0
+1785  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1786  getpid( <unfinished ...>
+1785  getpid( <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1785  <... getpid resumed>)             = 1782
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1785  read(8 <unfinished ...>
+1786  <... poll resumed>)               = 0 (Timeout)
+1785  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1786  epoll_wait(7 <unfinished ...>
+1785  getpid()                          = 1782
+1785  write(6, "\1\0\0\0\0\0\0\0", 8)   = 8
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914005de0}], 256, -1) = 1
+1785  getpid( <unfinished ...>
+1786  getpid( <unfinished ...>
+1785  <... getpid resumed>)             = 1782
+1786  <... getpid resumed>)             = 1782
+1785  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1785  <... poll resumed>)               = 0 (Timeout)
+1786  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1785  epoll_wait(5 <unfinished ...>
+1786  getpid()                          = 1782
+1786  read(6, "\1\0\0\0\0\0\0\0", 8)    = 8
+1786  getpid()                          = 1782
+1786  write(8, "\1\0\0\0\0\0\0\0", 8)   = 8
+1785  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e9100014c0}], 256, -1) = 1
+1786  getpid( <unfinished ...>
+1785  getpid( <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1785  <... getpid resumed>)             = 1782
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1785  poll([{fd=8, events=POLLIN}], 1, 0 <unfinished ...>
+1786  <... poll resumed>)               = 0 (Timeout)
+1785  <... poll resumed>)               = 1 ([{fd=8, revents=POLLIN}])
+1786  epoll_wait(7 <unfinished ...>
+1785  getpid()                          = 1782
+1785  read(8, "\1\0\0\0\0\0\0\0", 8)    = 8
+1785  getpid()                          = 1782
+1785  poll([{fd=8, events=POLLIN}], 1, 0) = 0 (Timeout)
+1785  epoll_ctl(5, EPOLL_CTL_DEL, 8, 0x70e9100014c4) = 0
+1785  getpid()                          = 1782
+1785  write(4, "\1\0\0\0\0\0\0\0", 8)   = 8
+1785  close(8)                          = 0
+1785  epoll_wait(5, [{events=EPOLLIN, data=0x70e914000bc0}], 256, -1) = 1
+1785  getpid()                          = 1782
+1785  getpid()                          = 1782
+1785  poll([{fd=4, events=POLLIN}], 1, 0) = 1 ([{fd=4, revents=POLLIN}])
+1785  getpid()                          = 1782
+1785  read(4, "\1\0\0\0\0\0\0\0", 8)    = 8
+1785  getpid()                          = 1782
+1785  getpid()                          = 1782
+1785  write(3, "\1\0\0\0\0\0\0\0", 8)   = 8
+1783  <... poll resumed>)               = 1 ([{fd=3, revents=POLLIN}])
+1785  epoll_ctl(5, EPOLL_CTL_DEL, 4, 0x70e914000bc4 <unfinished ...>
+1783  getpid( <unfinished ...>
+1785  <... epoll_ctl resumed>)          = 0
+1783  <... getpid resumed>)             = 1782
+1785  getpid( <unfinished ...>
+1783  read(3 <unfinished ...>
+1785  <... getpid resumed>)             = 1782
+1783  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1785  getpid( <unfinished ...>
+1783  getpid( <unfinished ...>
+1785  <... getpid resumed>)             = 1782
+1783  <... getpid resumed>)             = 1782
+1785  poll([{fd=4, events=POLLIN}], 1, 0 <unfinished ...>
+1783  write(6, "\1\0\0\0\0\0\0\0", 8 <unfinished ...>
+1785  <... poll resumed>)               = 0 (Timeout)
+1786  <... epoll_wait resumed>, [{events=EPOLLIN, data=0x70e914005de0}], 256, -1) = 1
+1783  <... write resumed>)              = 8
+1786  getpid( <unfinished ...>
+1785  rt_sigprocmask(SIG_BLOCK, ~[RT_1] <unfinished ...>
+1786  <... getpid resumed>)             = 1782
+1783  futex(0x70e91aae3ce8, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 2, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1786  poll([{fd=6, events=POLLIN}], 1, 0 <unfinished ...>
+1785  <... rt_sigprocmask resumed>, NULL, 8) = 0
+1786  <... poll resumed>)               = 1 ([{fd=6, revents=POLLIN}])
+1785  madvise(0x70e91aae4000, 8368128, MADV_DONTNEED <unfinished ...>
+1786  getpid( <unfinished ...>
+1785  <... madvise resumed>)            = 0
+1786  <... getpid resumed>)             = 1782
+1785  exit(0 <unfinished ...>
+1786  read(6 <unfinished ...>
+1785  <... exit resumed>)               = ?
+1786  <... read resumed>, "\1\0\0\0\0\0\0\0", 8) = 8
+1785  +++ exited with 0 +++
+1786  epoll_ctl(7, EPOLL_CTL_DEL, 6, 0x70e914005de4) = 0
+1786  getpid()                          = 1782
+1786  poll([{fd=6, events=POLLIN}], 1, 0) = 0 (Timeout)
+1786  rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+1786  madvise(0x70e91a2e3000, 8368128, MADV_DONTNEED) = 0
+1786  exit(0)                           = ?
+1786  +++ exited with 0 +++
+1783  <... futex resumed>)              = 0
+1783  close(7)                          = 0
+1783  close(6)                          = 0
+1783  close(5)                          = 0
+1783  close(4)                          = 0
+1783  close(3)                          = 0
+1783  rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+1783  madvise(0x70e91bae6000, 8368128, MADV_DONTNEED) = 0
+1783  exit(0)                           = ?
+1782  <... futex resumed>)              = 0
+1783  +++ exited with 0 +++
+1782  munmap(0x70e9192e1000, 8392704)   = 0
+1782  futex(0x70e91bae5ce8, FUTEX_WAIT_BITSET|FUTEX_CLOCK_REALTIME, 2, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+1784  <... clock_nanosleep resumed>, NULL) = 0
+1784  rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+1784  madvise(0x70e91b2e5000, 8368128, MADV_DONTNEED) = 0
+1784  exit(0)                           = ?
+1782  <... futex resumed>)              = 0
+1784  +++ exited with 0 +++
+1782  munmap(0x70e919ae2000, 8392704)   = 0
+1782  exit_group(0)                     = ?
+1782  +++ exited with 0 +++
